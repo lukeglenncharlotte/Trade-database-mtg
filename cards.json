@@ -1,5 +1,5 @@
 {
- "updated": "2026-11-23T06:00",
+ "updated": "2026-11-30T06:00",
  "cards": [
   {
    "id": "wot-71-foil-big_marn_deck",
@@ -13,55 +13,55 @@
    "foilType": "Traditional foil",
    "condition": "NM/LP",
    "quantity": 1,
-   "priceUsd": 421.8,
+   "priceUsd": 427.17,
    "priceEstimated": false,
-   "priceUpdated": "2026-11-23",
+   "priceUpdated": "2026-11-30",
    "priceSource": "TCGplayer market (live)",
    "tcgplayerId": 509566,
    "recentSales": [
     {
-     "date": "2026-11-22",
+     "date": "2026-11-30",
      "condition": "Near Mint",
      "variant": "Normal",
-     "price": 151.52,
-     "shipping": 1.49,
+     "price": 148.0,
+     "shipping": 4.99,
      "qty": 1
     },
     {
-     "date": "2026-11-21",
+     "date": "2026-11-29",
      "condition": "Near Mint",
      "variant": "Normal",
-     "price": 151.49,
-     "shipping": 1.49,
-     "qty": 1
-    },
-    {
-     "date": "2026-11-20",
-     "condition": "Near Mint",
-     "variant": "Normal",
-     "price": 171.8,
+     "price": 152.15,
      "shipping": 0.0,
      "qty": 1
     },
     {
-     "date": "2026-11-20",
+     "date": "2026-11-29",
      "condition": "Near Mint",
      "variant": "Normal",
-     "price": 154.99,
+     "price": 160.0,
      "shipping": 0.0,
      "qty": 1
     },
     {
-     "date": "2026-11-19",
+     "date": "2026-11-28",
      "condition": "Near Mint",
      "variant": "Normal",
-     "price": 151.51,
+     "price": 143.7,
+     "shipping": 0.0,
+     "qty": 1
+    },
+    {
+     "date": "2026-11-28",
+     "condition": "Near Mint",
+     "variant": "Normal",
+     "price": 143.7,
      "shipping": 0.0,
      "qty": 1
     }
    ],
    "salesMatchedVariant": false,
-   "salesFetched": "2026-11-23T05:59",
+   "salesFetched": "2026-11-30T05:59",
    "imageUrl": "https://cards.scryfall.io/large/front/e/6/e6a06aad-6073-465b-89d0-8c4ae4307aff.jpg?1783914913",
    "imageLarge": "https://cards.scryfall.io/png/front/e/6/e6a06aad-6073-465b-89d0-8c4ae4307aff.png?1783914913",
    "faceImages": null,
@@ -82,9 +82,9 @@
    "foilType": "Textured foil",
    "condition": "NM/LP",
    "quantity": 1,
-   "priceUsd": 371.95,
+   "priceUsd": 380.84,
    "priceEstimated": false,
-   "priceUpdated": "2026-11-23",
+   "priceUpdated": "2026-11-30",
    "priceSource": "TCGplayer market (live)",
    "tcgplayerId": 544249,
    "recentSales": [
@@ -130,13 +130,82 @@
     }
    ],
    "salesMatchedVariant": true,
-   "salesFetched": "2026-11-23T05:59",
+   "salesFetched": "2026-11-30T05:59",
    "imageUrl": "https://cards.scryfall.io/large/front/3/3/33ebd4c1-e7ea-4708-8b7c-c47ca6b63c22.jpg?1783911705",
    "imageLarge": "https://cards.scryfall.io/png/front/3/3/33ebd4c1-e7ea-4708-8b7c-c47ca6b63c22.png?1783911705",
    "faceImages": null,
    "scryfallUri": "https://scryfall.com/card/otp/67/mana-drain",
    "tcgplayerUri": "https://www.tcgplayer.com/product/544249",
    "artist": "Florey",
+   "collection": "Big Marn deck"
+  },
+  {
+   "id": "eos-106-foil-big_marn_deck",
+   "name": "Gemstone Caverns",
+   "set": "Edge of Eternities: Stellar Sights",
+   "setCode": "EOS",
+   "collectorNumber": "106",
+   "rarity": "mythic",
+   "treatment": "Borderless",
+   "finish": "foil",
+   "foilType": "Galaxy foil",
+   "condition": "NM/LP",
+   "quantity": 1,
+   "priceUsd": 365.43,
+   "priceEstimated": false,
+   "priceUpdated": "2026-11-30",
+   "priceSource": "TCGplayer market (live)",
+   "tcgplayerId": 641851,
+   "recentSales": [
+    {
+     "date": "2026-11-29",
+     "condition": "Near Mint",
+     "variant": "Foil",
+     "price": 378.0,
+     "shipping": 0.0,
+     "qty": 1
+    },
+    {
+     "date": "2026-11-27",
+     "condition": "Near Mint",
+     "variant": "Foil",
+     "price": 324.99,
+     "shipping": 0.0,
+     "qty": 1
+    },
+    {
+     "date": "2026-11-07",
+     "condition": "Near Mint",
+     "variant": "Foil",
+     "price": 325.99,
+     "shipping": 0.0,
+     "qty": 1
+    },
+    {
+     "date": "2026-10-26",
+     "condition": "Near Mint",
+     "variant": "Foil",
+     "price": 406.24,
+     "shipping": 0.0,
+     "qty": 1
+    },
+    {
+     "date": "2026-10-24",
+     "condition": "Lightly Played",
+     "variant": "Foil",
+     "price": 326.18,
+     "shipping": 0.0,
+     "qty": 1
+    }
+   ],
+   "salesMatchedVariant": true,
+   "salesFetched": "2026-11-30T05:59",
+   "imageUrl": "https://cards.scryfall.io/large/front/9/4/946f355a-f621-4571-8082-cebba73ebd1c.jpg?1783905830",
+   "imageLarge": "https://cards.scryfall.io/png/front/9/4/946f355a-f621-4571-8082-cebba73ebd1c.png?1783905830",
+   "faceImages": null,
+   "scryfallUri": "https://scryfall.com/card/eos/106/gemstone-caverns",
+   "tcgplayerUri": "https://www.tcgplayer.com/product/641851",
+   "artist": "Mark Poole",
    "collection": "Big Marn deck"
   },
   {
@@ -151,9 +220,9 @@
    "foilType": "Textured foil",
    "condition": "NM/LP",
    "quantity": 1,
-   "priceUsd": 358.03,
+   "priceUsd": 357.37,
    "priceEstimated": false,
-   "priceUpdated": "2026-11-23",
+   "priceUpdated": "2026-11-30",
    "priceSource": "TCGplayer market (live)",
    "tcgplayerId": 544896,
    "recentSales": [
@@ -199,82 +268,13 @@
     }
    ],
    "salesMatchedVariant": true,
-   "salesFetched": "2026-11-23T05:59",
+   "salesFetched": "2026-11-30T05:59",
    "imageUrl": "https://cards.scryfall.io/large/front/9/8/9857225a-3525-4e42-852c-6d2f7400e931.jpg?1783911706",
    "imageLarge": "https://cards.scryfall.io/png/front/9/8/9857225a-3525-4e42-852c-6d2f7400e931.png?1783911706",
    "faceImages": null,
    "scryfallUri": "https://scryfall.com/card/otp/68/mindbreak-trap",
    "tcgplayerUri": "https://www.tcgplayer.com/product/544896",
    "artist": "Arik Roper",
-   "collection": "Big Marn deck"
-  },
-  {
-   "id": "eos-106-foil-big_marn_deck",
-   "name": "Gemstone Caverns",
-   "set": "Edge of Eternities: Stellar Sights",
-   "setCode": "EOS",
-   "collectorNumber": "106",
-   "rarity": "mythic",
-   "treatment": "Borderless",
-   "finish": "foil",
-   "foilType": "Galaxy foil",
-   "condition": "NM/LP",
-   "quantity": 1,
-   "priceUsd": 352.89,
-   "priceEstimated": false,
-   "priceUpdated": "2026-11-23",
-   "priceSource": "TCGplayer market (live)",
-   "tcgplayerId": 641851,
-   "recentSales": [
-    {
-     "date": "2026-11-07",
-     "condition": "Near Mint",
-     "variant": "Foil",
-     "price": 325.99,
-     "shipping": 0.0,
-     "qty": 1
-    },
-    {
-     "date": "2026-10-26",
-     "condition": "Near Mint",
-     "variant": "Foil",
-     "price": 406.24,
-     "shipping": 0.0,
-     "qty": 1
-    },
-    {
-     "date": "2026-10-24",
-     "condition": "Lightly Played",
-     "variant": "Foil",
-     "price": 326.18,
-     "shipping": 0.0,
-     "qty": 1
-    },
-    {
-     "date": "2026-10-03",
-     "condition": "Near Mint",
-     "variant": "Foil",
-     "price": 400.0,
-     "shipping": 1.99,
-     "qty": 1
-    },
-    {
-     "date": "2026-09-12",
-     "condition": "Near Mint",
-     "variant": "Foil",
-     "price": 517.76,
-     "shipping": 0.0,
-     "qty": 1
-    }
-   ],
-   "salesMatchedVariant": true,
-   "salesFetched": "2026-11-23T05:59",
-   "imageUrl": "https://cards.scryfall.io/large/front/9/4/946f355a-f621-4571-8082-cebba73ebd1c.jpg?1783905830",
-   "imageLarge": "https://cards.scryfall.io/png/front/9/4/946f355a-f621-4571-8082-cebba73ebd1c.png?1783905830",
-   "faceImages": null,
-   "scryfallUri": "https://scryfall.com/card/eos/106/gemstone-caverns",
-   "tcgplayerUri": "https://www.tcgplayer.com/product/641851",
-   "artist": "Mark Poole",
    "collection": "Big Marn deck"
   },
   {
@@ -289,12 +289,36 @@
    "foilType": "Halo foil",
    "condition": "NM/LP",
    "quantity": 1,
-   "priceUsd": 324.75,
+   "priceUsd": 326.98,
    "priceEstimated": false,
-   "priceUpdated": "2026-11-23",
+   "priceUpdated": "2026-11-30",
    "priceSource": "TCGplayer market (live)",
    "tcgplayerId": 623963,
    "recentSales": [
+    {
+     "date": "2026-11-27",
+     "condition": "Near Mint",
+     "variant": "Foil",
+     "price": 311.5,
+     "shipping": 4.99,
+     "qty": 1
+    },
+    {
+     "date": "2026-11-27",
+     "condition": "Near Mint",
+     "variant": "Foil",
+     "price": 335.81,
+     "shipping": 0.0,
+     "qty": 1
+    },
+    {
+     "date": "2026-11-24",
+     "condition": "Near Mint",
+     "variant": "Foil",
+     "price": 125.0,
+     "shipping": 0.99,
+     "qty": 1
+    },
     {
      "date": "2026-11-09",
      "condition": "Near Mint",
@@ -310,34 +334,10 @@
      "price": 300.52,
      "shipping": 0.0,
      "qty": 1
-    },
-    {
-     "date": "2026-11-01",
-     "condition": "Near Mint",
-     "variant": "Foil",
-     "price": 320.95,
-     "shipping": 0.0,
-     "qty": 1
-    },
-    {
-     "date": "2026-10-25",
-     "condition": "Near Mint",
-     "variant": "Foil",
-     "price": 323.95,
-     "shipping": 0.0,
-     "qty": 1
-    },
-    {
-     "date": "2026-10-23",
-     "condition": "Lightly Played",
-     "variant": "Foil",
-     "price": 300.45,
-     "shipping": 0.0,
-     "qty": 1
     }
    ],
    "salesMatchedVariant": true,
-   "salesFetched": "2026-11-23T05:59",
+   "salesFetched": "2026-11-30T05:59",
    "imageUrl": "https://cards.scryfall.io/large/front/8/9/89b98fd0-e2e5-4533-af2b-5230af2c88bd.jpg?1783907201",
    "imageLarge": "https://cards.scryfall.io/png/front/8/9/89b98fd0-e2e5-4533-af2b-5230af2c88bd.png?1783907201",
    "faceImages": null,
@@ -358,55 +358,55 @@
    "foilType": null,
    "condition": "HP",
    "quantity": 1,
-   "priceUsd": 294.13,
+   "priceUsd": 295.58,
    "priceEstimated": true,
-   "priceUpdated": "2026-11-23",
+   "priceUpdated": "2026-11-30",
    "priceSource": "TCGplayer market (live)",
    "tcgplayerId": 1556,
    "recentSales": [
     {
-     "date": "2026-11-22",
+     "date": "2026-11-30",
      "condition": "Moderately Played",
      "variant": "Normal",
-     "price": 315.0,
+     "price": 315.4,
      "shipping": 0.0,
      "qty": 1
     },
     {
-     "date": "2026-11-21",
-     "condition": "Moderately Played",
+     "date": "2026-11-30",
+     "condition": "Heavily Played",
      "variant": "Normal",
-     "price": 310.0,
-     "shipping": 3.49,
-     "qty": 1
-    },
-    {
-     "date": "2026-11-21",
-     "condition": "Damaged",
-     "variant": "Normal",
-     "price": 274.0,
+     "price": 292.99,
      "shipping": 0.0,
      "qty": 1
     },
     {
-     "date": "2026-11-20",
+     "date": "2026-11-30",
+     "condition": "Heavily Played",
+     "variant": "Normal",
+     "price": 301.47,
+     "shipping": 0.0,
+     "qty": 2
+    },
+    {
+     "date": "2026-11-29",
      "condition": "Moderately Played",
      "variant": "Normal",
-     "price": 375.0,
-     "shipping": 1.65,
+     "price": 328.99,
+     "shipping": 1.49,
      "qty": 1
     },
     {
-     "date": "2026-11-18",
-     "condition": "Near Mint",
+     "date": "2026-11-29",
+     "condition": "Lightly Played",
      "variant": "Normal",
-     "price": 458.69,
+     "price": 370.98,
      "shipping": 0.0,
      "qty": 1
     }
    ],
    "salesMatchedVariant": true,
-   "salesFetched": "2026-11-23T05:59",
+   "salesFetched": "2026-11-30T05:59",
    "imageUrl": "https://cards.scryfall.io/large/front/4/7/472034a2-0ba9-4876-ab7a-aa7013d603bb.jpg?1783948277",
    "imageLarge": "https://cards.scryfall.io/png/front/4/7/472034a2-0ba9-4876-ab7a-aa7013d603bb.png?1783948277",
    "faceImages": null,
@@ -427,12 +427,20 @@
    "foilType": "Traditional foil",
    "condition": "NM/LP",
    "quantity": 1,
-   "priceUsd": 233.26,
+   "priceUsd": 235.15,
    "priceEstimated": false,
-   "priceUpdated": "2026-11-23",
+   "priceUpdated": "2026-11-30",
    "priceSource": "TCGplayer market (live)",
    "tcgplayerId": 512576,
    "recentSales": [
+    {
+     "date": "2026-11-25",
+     "condition": "Moderately Played",
+     "variant": "Foil",
+     "price": 300.0,
+     "shipping": 0.0,
+     "qty": 1
+    },
     {
      "date": "2026-11-15",
      "condition": "Near Mint",
@@ -464,18 +472,10 @@
      "price": 399.99,
      "shipping": 0.0,
      "qty": 1
-    },
-    {
-     "date": "2026-10-23",
-     "condition": "Lightly Played",
-     "variant": "Foil",
-     "price": 236.68,
-     "shipping": 0.98,
-     "qty": 1
     }
    ],
    "salesMatchedVariant": true,
-   "salesFetched": "2026-11-23T05:59",
+   "salesFetched": "2026-11-30T05:59",
    "imageUrl": "https://cards.scryfall.io/large/front/3/1/3161968d-df23-42c0-8e16-b5746cf8f1d1.jpg?1783916408",
    "imageLarge": "https://cards.scryfall.io/png/front/3/1/3161968d-df23-42c0-8e16-b5746cf8f1d1.png?1783916408",
    "faceImages": null,
@@ -498,10 +498,34 @@
    "quantity": 1,
    "priceUsd": 218.26,
    "priceEstimated": false,
-   "priceUpdated": "2026-11-23",
+   "priceUpdated": "2026-11-30",
    "priceSource": "TCGplayer market (live)",
    "tcgplayerId": 498829,
    "recentSales": [
+    {
+     "date": "2026-11-28",
+     "condition": "Lightly Played",
+     "variant": "Foil",
+     "price": 171.9,
+     "shipping": 0.0,
+     "qty": 1
+    },
+    {
+     "date": "2026-11-27",
+     "condition": "Lightly Played",
+     "variant": "Foil",
+     "price": 171.9,
+     "shipping": 0.0,
+     "qty": 1
+    },
+    {
+     "date": "2026-11-26",
+     "condition": "Lightly Played",
+     "variant": "Foil",
+     "price": 182.49,
+     "shipping": 0.0,
+     "qty": 1
+    },
     {
      "date": "2026-11-02",
      "condition": "Near Mint",
@@ -517,34 +541,10 @@
      "price": 162.67,
      "shipping": 4.99,
      "qty": 1
-    },
-    {
-     "date": "2026-10-19",
-     "condition": "Near Mint",
-     "variant": "Foil",
-     "price": 209.43,
-     "shipping": 1.49,
-     "qty": 1
-    },
-    {
-     "date": "2026-10-14",
-     "condition": "Near Mint",
-     "variant": "Foil",
-     "price": 214.99,
-     "shipping": 0.0,
-     "qty": 1
-    },
-    {
-     "date": "2026-10-06",
-     "condition": "Near Mint",
-     "variant": "Foil",
-     "price": 226.51,
-     "shipping": 0.99,
-     "qty": 1
     }
    ],
    "salesMatchedVariant": true,
-   "salesFetched": "2026-11-23T05:59",
+   "salesFetched": "2026-11-30T05:59",
    "imageUrl": "https://cards.scryfall.io/large/front/b/1/b1a74aab-dcf2-426d-9cc5-9ef771d8227a.jpg?1783915819",
    "imageLarge": "https://cards.scryfall.io/png/front/b/1/b1a74aab-dcf2-426d-9cc5-9ef771d8227a.png?1783915819",
    "faceImages": null,
@@ -565,31 +565,23 @@
    "foilType": "Traditional foil",
    "condition": "NM/LP",
    "quantity": 1,
-   "priceUsd": 193.29,
+   "priceUsd": 193.13,
    "priceEstimated": false,
-   "priceUpdated": "2026-11-23",
+   "priceUpdated": "2026-11-30",
    "priceSource": "TCGplayer market (live)",
    "tcgplayerId": 643635,
    "recentSales": [
     {
-     "date": "2026-11-22",
+     "date": "2026-11-30",
      "condition": "Near Mint",
      "variant": "Foil",
-     "price": 193.31,
-     "shipping": 1.99,
-     "qty": 1
-    },
-    {
-     "date": "2026-11-21",
-     "condition": "Lightly Played",
-     "variant": "Foil",
-     "price": 194.36,
-     "shipping": 0.99,
+     "price": 184.98,
+     "shipping": 0.0,
      "qty": 1
     }
    ],
    "salesMatchedVariant": true,
-   "salesFetched": "2026-11-23T05:59",
+   "salesFetched": "2026-11-30T05:59",
    "imageUrl": "https://cards.scryfall.io/large/front/3/a/3afebe8a-9f21-4260-8e93-1ab1dff13c09.jpg?1783905865",
    "imageLarge": "https://cards.scryfall.io/png/front/3/a/3afebe8a-9f21-4260-8e93-1ab1dff13c09.png?1783905865",
    "faceImages": null,
@@ -610,23 +602,31 @@
    "foilType": "Traditional foil",
    "condition": "NM/LP",
    "quantity": 1,
-   "priceUsd": 168.56,
+   "priceUsd": 167.98,
    "priceEstimated": false,
-   "priceUpdated": "2026-11-23",
+   "priceUpdated": "2026-11-30",
    "priceSource": "TCGplayer market (live)",
    "tcgplayerId": 552900,
    "recentSales": [
     {
-     "date": "2026-11-20",
-     "condition": "Lightly Played",
+     "date": "2026-11-30",
+     "condition": "Moderately Played",
      "variant": "Foil",
-     "price": 149.84,
-     "shipping": 0.99,
+     "price": 154.8,
+     "shipping": 0.0,
+     "qty": 1
+    },
+    {
+     "date": "2026-11-29",
+     "condition": "Near Mint",
+     "variant": "Foil",
+     "price": 167.48,
+     "shipping": 0.0,
      "qty": 1
     }
    ],
    "salesMatchedVariant": true,
-   "salesFetched": "2026-11-23T06:00",
+   "salesFetched": "2026-11-30T05:59",
    "imageUrl": "https://cards.scryfall.io/large/front/c/8/c86b8a75-9e31-4a44-95b8-c83b9a49646f.jpg?1784634451",
    "imageLarge": "https://cards.scryfall.io/png/front/c/8/c86b8a75-9e31-4a44-95b8-c83b9a49646f.png?1784634451",
    "faceImages": null,
@@ -647,55 +647,55 @@
    "foilType": "Galaxy foil",
    "condition": "NM/LP",
    "quantity": 1,
-   "priceUsd": 154.75,
+   "priceUsd": 153.75,
    "priceEstimated": false,
-   "priceUpdated": "2026-11-23",
+   "priceUpdated": "2026-11-30",
    "priceSource": "TCGplayer market (live)",
    "tcgplayerId": 287158,
    "recentSales": [
     {
-     "date": "2026-11-22",
-     "condition": "Moderately Played",
+     "date": "2026-11-30",
+     "condition": "Near Mint",
      "variant": "Foil",
-     "price": 141.55,
+     "price": 155.0,
      "shipping": 0.0,
      "qty": 1
     },
     {
-     "date": "2026-11-21",
+     "date": "2026-11-28",
      "condition": "Near Mint",
      "variant": "Foil",
-     "price": 153.99,
+     "price": 154.35,
+     "shipping": 0.49,
+     "qty": 1
+    },
+    {
+     "date": "2026-11-28",
+     "condition": "Lightly Played",
+     "variant": "Foil",
+     "price": 112.2,
      "shipping": 0.0,
      "qty": 1
     },
     {
-     "date": "2026-11-18",
-     "condition": "Near Mint",
+     "date": "2026-11-28",
+     "condition": "Lightly Played",
      "variant": "Foil",
-     "price": 153.98,
+     "price": 112.2,
      "shipping": 0.0,
      "qty": 1
     },
     {
-     "date": "2026-11-17",
+     "date": "2026-11-27",
      "condition": "Near Mint",
      "variant": "Foil",
-     "price": 150.0,
-     "shipping": 0.0,
-     "qty": 1
-    },
-    {
-     "date": "2026-11-16",
-     "condition": "Near Mint",
-     "variant": "Foil",
-     "price": 149.99,
-     "shipping": 0.0,
+     "price": 154.35,
+     "shipping": 6.99,
      "qty": 1
     }
    ],
    "salesMatchedVariant": true,
-   "salesFetched": "2026-11-23T06:00",
+   "salesFetched": "2026-11-30T05:59",
    "imageUrl": "https://cards.scryfall.io/large/front/0/f/0f1296cc-59aa-412d-9115-99fdc9ada754.jpg?1783920339",
    "imageLarge": "https://cards.scryfall.io/png/front/0/f/0f1296cc-59aa-412d-9115-99fdc9ada754.png?1783920339",
    "faceImages": null,
@@ -716,31 +716,47 @@
    "foilType": "Silver foil",
    "condition": "NM/LP",
    "quantity": 1,
-   "priceUsd": 137.53,
+   "priceUsd": 138.5,
    "priceEstimated": false,
-   "priceUpdated": "2026-11-23",
+   "priceUpdated": "2026-11-30",
    "priceSource": "TCGplayer market (live)",
    "tcgplayerId": 517458,
    "recentSales": [
     {
-     "date": "2026-11-19",
+     "date": "2026-11-29",
      "condition": "Near Mint",
      "variant": "Foil",
-     "price": 125.0,
+     "price": 120.99,
      "shipping": 0.0,
      "qty": 1
     },
     {
-     "date": "2026-11-17",
+     "date": "2026-11-28",
      "condition": "Lightly Played",
      "variant": "Foil",
-     "price": 133.47,
+     "price": 118.44,
+     "shipping": 1.31,
+     "qty": 1
+    },
+    {
+     "date": "2026-11-28",
+     "condition": "Heavily Played",
+     "variant": "Foil",
+     "price": 79.99,
+     "shipping": 0.0,
+     "qty": 1
+    },
+    {
+     "date": "2026-11-27",
+     "condition": "Lightly Played",
+     "variant": "Foil",
+     "price": 139.99,
      "shipping": 0.0,
      "qty": 1
     }
    ],
    "salesMatchedVariant": true,
-   "salesFetched": "2026-11-23T06:00",
+   "salesFetched": "2026-11-30T05:59",
    "imageUrl": "https://cards.scryfall.io/large/front/0/9/09535dd7-5d14-426e-8bbb-efdfe9b7543d.jpg?1783914186",
    "imageLarge": "https://cards.scryfall.io/png/front/0/9/09535dd7-5d14-426e-8bbb-efdfe9b7543d.png?1783914186",
    "faceImages": null,
@@ -761,98 +777,37 @@
    "foilType": "Traditional foil",
    "condition": "NM/LP",
    "quantity": 1,
-   "priceUsd": 113.04,
+   "priceUsd": 113.32,
    "priceEstimated": false,
-   "priceUpdated": "2026-11-23",
+   "priceUpdated": "2026-11-30",
    "priceSource": "TCGplayer market (live)",
    "tcgplayerId": 662085,
    "recentSales": [
     {
-     "date": "2026-11-23",
+     "date": "2026-11-30",
+     "condition": "Near Mint",
+     "variant": "Foil",
+     "price": 117.51,
+     "shipping": 1.49,
+     "qty": 1
+    },
+    {
+     "date": "2026-11-30",
      "condition": "Lightly Played",
      "variant": "Foil",
-     "price": 105.99,
-     "shipping": 0.0,
+     "price": 112.24,
+     "shipping": 1.59,
      "qty": 1
     }
    ],
    "salesMatchedVariant": true,
-   "salesFetched": "2026-11-23T06:00",
+   "salesFetched": "2026-11-30T05:59",
    "imageUrl": "https://cards.scryfall.io/large/front/e/9/e9a213c8-f9b5-4fcb-969c-b6c574810f21.jpg?1783905108",
    "imageLarge": "https://cards.scryfall.io/png/front/e/9/e9a213c8-f9b5-4fcb-969c-b6c574810f21.png?1783905108",
    "faceImages": null,
    "scryfallUri": "https://scryfall.com/card/slc/21/urzas-saga",
    "tcgplayerUri": "https://www.tcgplayer.com/product/662085",
    "artist": "Sadboi",
-   "collection": "Big Marn deck"
-  },
-  {
-   "id": "one-346-foil-big_marn_deck",
-   "name": "Mondrak, Glory Dominus",
-   "set": "Phyrexia: All Will Be One",
-   "setCode": "ONE",
-   "collectorNumber": "346",
-   "rarity": "mythic",
-   "treatment": "Borderless",
-   "finish": "foil",
-   "foilType": "Oil slick raised foil",
-   "condition": "NM/LP",
-   "quantity": 1,
-   "priceUsd": 108.05,
-   "priceEstimated": false,
-   "priceUpdated": "2026-11-23",
-   "priceSource": "TCGplayer market (live)",
-   "tcgplayerId": 478283,
-   "recentSales": [
-    {
-     "date": "2026-11-19",
-     "condition": "Lightly Played",
-     "variant": "Foil",
-     "price": 91.85,
-     "shipping": 2.0,
-     "qty": 1
-    },
-    {
-     "date": "2026-11-17",
-     "condition": "Lightly Played",
-     "variant": "Foil",
-     "price": 112.99,
-     "shipping": 0.0,
-     "qty": 1
-    },
-    {
-     "date": "2026-11-16",
-     "condition": "Near Mint",
-     "variant": "Foil",
-     "price": 115.0,
-     "shipping": 0.0,
-     "qty": 1
-    },
-    {
-     "date": "2026-11-14",
-     "condition": "Near Mint",
-     "variant": "Foil",
-     "price": 114.99,
-     "shipping": 0.0,
-     "qty": 1
-    },
-    {
-     "date": "2026-11-12",
-     "condition": "Lightly Played",
-     "variant": "Foil",
-     "price": 112.98,
-     "shipping": 0.0,
-     "qty": 1
-    }
-   ],
-   "salesMatchedVariant": true,
-   "salesFetched": "2026-11-23T06:00",
-   "imageUrl": "https://cards.scryfall.io/large/front/1/e/1ef1b6a8-0151-4e41-a909-3d519dc19f14.jpg?1783917942",
-   "imageLarge": "https://cards.scryfall.io/png/front/1/e/1ef1b6a8-0151-4e41-a909-3d519dc19f14.png?1783917942",
-   "faceImages": null,
-   "scryfallUri": "https://scryfall.com/card/one/346/mondrak-glory-dominus",
-   "tcgplayerUri": "https://www.tcgplayer.com/product/478283",
-   "artist": "rishxxv",
    "collection": "Big Marn deck"
   },
   {
@@ -867,61 +822,122 @@
    "foilType": null,
    "condition": "NM/LP",
    "quantity": 1,
-   "priceUsd": 105.49,
+   "priceUsd": 110.17,
    "priceEstimated": false,
-   "priceUpdated": "2026-11-23",
+   "priceUpdated": "2026-11-30",
    "priceSource": "TCGplayer market (live)",
    "tcgplayerId": 487805,
    "recentSales": [
     {
-     "date": "2026-11-23",
+     "date": "2026-11-30",
      "condition": "Near Mint",
      "variant": "Normal",
-     "price": 123.42,
+     "price": 107.0,
      "shipping": 0.0,
      "qty": 1
     },
     {
-     "date": "2026-11-23",
+     "date": "2026-11-30",
      "condition": "Near Mint",
      "variant": "Normal",
-     "price": 103.53,
+     "price": 107.0,
      "shipping": 0.0,
      "qty": 1
     },
     {
-     "date": "2026-11-23",
+     "date": "2026-11-30",
      "condition": "Near Mint",
      "variant": "Normal",
-     "price": 121.0,
+     "price": 106.45,
      "shipping": 0.0,
-     "qty": 1
+     "qty": 2
     },
     {
-     "date": "2026-11-22",
+     "date": "2026-11-30",
      "condition": "Near Mint",
      "variant": "Normal",
-     "price": 99.3,
-     "shipping": 1.7,
-     "qty": 1
-    },
-    {
-     "date": "2026-11-22",
-     "condition": "Near Mint",
-     "variant": "Normal",
-     "price": 120.96,
-     "shipping": 0.0,
+     "price": 102.7,
+     "shipping": 1.49,
      "qty": 1
     }
    ],
    "salesMatchedVariant": true,
-   "salesFetched": "2026-11-23T06:00",
+   "salesFetched": "2026-11-30T05:59",
    "imageUrl": "https://cards.scryfall.io/large/front/d/5/d5806e68-1054-458e-866d-1f2470f682b2.jpg?1790212038",
    "imageLarge": "https://cards.scryfall.io/png/front/d/5/d5806e68-1054-458e-866d-1f2470f682b2.png?1790212038",
    "faceImages": null,
    "scryfallUri": "https://scryfall.com/card/ltr/246/the-one-ring",
    "tcgplayerUri": "https://www.tcgplayer.com/product/487805",
    "artist": "Veli Nystr\u00f6m",
+   "collection": "Big Marn deck"
+  },
+  {
+   "id": "one-346-foil-big_marn_deck",
+   "name": "Mondrak, Glory Dominus",
+   "set": "Phyrexia: All Will Be One",
+   "setCode": "ONE",
+   "collectorNumber": "346",
+   "rarity": "mythic",
+   "treatment": "Borderless",
+   "finish": "foil",
+   "foilType": "Oil slick raised foil",
+   "condition": "NM/LP",
+   "quantity": 1,
+   "priceUsd": 105.06,
+   "priceEstimated": false,
+   "priceUpdated": "2026-11-30",
+   "priceSource": "TCGplayer market (live)",
+   "tcgplayerId": 478283,
+   "recentSales": [
+    {
+     "date": "2026-11-29",
+     "condition": "Near Mint",
+     "variant": "Foil",
+     "price": 101.0,
+     "shipping": 0.0,
+     "qty": 1
+    },
+    {
+     "date": "2026-11-29",
+     "condition": "Lightly Played",
+     "variant": "Foil",
+     "price": 97.99,
+     "shipping": 0.0,
+     "qty": 1
+    },
+    {
+     "date": "2026-11-28",
+     "condition": "Near Mint",
+     "variant": "Foil",
+     "price": 101.25,
+     "shipping": 0.0,
+     "qty": 1
+    },
+    {
+     "date": "2026-11-28",
+     "condition": "Near Mint",
+     "variant": "Foil",
+     "price": 108.99,
+     "shipping": 0.0,
+     "qty": 1
+    },
+    {
+     "date": "2026-11-27",
+     "condition": "Near Mint",
+     "variant": "Foil",
+     "price": 108.16,
+     "shipping": 0.0,
+     "qty": 1
+    }
+   ],
+   "salesMatchedVariant": true,
+   "salesFetched": "2026-11-30T05:59",
+   "imageUrl": "https://cards.scryfall.io/large/front/1/e/1ef1b6a8-0151-4e41-a909-3d519dc19f14.jpg?1783917942",
+   "imageLarge": "https://cards.scryfall.io/png/front/1/e/1ef1b6a8-0151-4e41-a909-3d519dc19f14.png?1783917942",
+   "faceImages": null,
+   "scryfallUri": "https://scryfall.com/card/one/346/mondrak-glory-dominus",
+   "tcgplayerUri": "https://www.tcgplayer.com/product/478283",
+   "artist": "rishxxv",
    "collection": "Big Marn deck"
   },
   {
@@ -936,23 +952,31 @@
    "foilType": "Traditional foil",
    "condition": "NM/LP",
    "quantity": 1,
-   "priceUsd": 103.39,
+   "priceUsd": 104.64,
    "priceEstimated": false,
-   "priceUpdated": "2026-11-23",
+   "priceUpdated": "2026-11-30",
    "priceSource": "TCGplayer market (live)",
    "tcgplayerId": 505763,
    "recentSales": [
     {
-     "date": "2026-11-22",
+     "date": "2026-11-30",
      "condition": "Near Mint",
      "variant": "Foil",
-     "price": 102.4,
-     "shipping": 0.0,
+     "price": 103.0,
+     "shipping": 1.0,
+     "qty": 1
+    },
+    {
+     "date": "2026-11-29",
+     "condition": "Near Mint",
+     "variant": "Foil",
+     "price": 108.47,
+     "shipping": 0.99,
      "qty": 1
     }
    ],
    "salesMatchedVariant": true,
-   "salesFetched": "2026-11-23T06:00",
+   "salesFetched": "2026-11-30T05:59",
    "imageUrl": "https://cards.scryfall.io/large/front/c/1/c103c4d8-5a3c-443b-9caf-f41f8b61e73f.jpg?1783915494",
    "imageLarge": "https://cards.scryfall.io/png/front/c/1/c103c4d8-5a3c-443b-9caf-f41f8b61e73f.png?1783915494",
    "faceImages": null,
@@ -973,12 +997,36 @@
    "foilType": "Traditional foil",
    "condition": "NM/LP",
    "quantity": 1,
-   "priceUsd": 95.34,
+   "priceUsd": 95.43,
    "priceEstimated": false,
-   "priceUpdated": "2026-11-23",
+   "priceUpdated": "2026-11-30",
    "priceSource": "TCGplayer market (live)",
    "tcgplayerId": 241450,
    "recentSales": [
+    {
+     "date": "2026-11-28",
+     "condition": "Lightly Played",
+     "variant": "Foil",
+     "price": 85.95,
+     "shipping": 1.99,
+     "qty": 1
+    },
+    {
+     "date": "2026-11-28",
+     "condition": "Near Mint",
+     "variant": "Foil",
+     "price": 96.68,
+     "shipping": 1.99,
+     "qty": 1
+    },
+    {
+     "date": "2026-11-25",
+     "condition": "Moderately Played",
+     "variant": "Foil",
+     "price": 75.72,
+     "shipping": 0.0,
+     "qty": 1
+    },
     {
      "date": "2026-11-13",
      "condition": "Lightly Played",
@@ -994,34 +1042,10 @@
      "price": 96.46,
      "shipping": 0.0,
      "qty": 1
-    },
-    {
-     "date": "2026-10-27",
-     "condition": "Near Mint",
-     "variant": "Foil",
-     "price": 100.0,
-     "shipping": 0.0,
-     "qty": 1
-    },
-    {
-     "date": "2026-10-06",
-     "condition": "Near Mint",
-     "variant": "Foil",
-     "price": 130.11,
-     "shipping": 0.0,
-     "qty": 1
-    },
-    {
-     "date": "2026-09-24",
-     "condition": "Lightly Played",
-     "variant": "Foil",
-     "price": 119.99,
-     "shipping": 0.0,
-     "qty": 1
     }
    ],
    "salesMatchedVariant": true,
-   "salesFetched": "2026-11-23T06:00",
+   "salesFetched": "2026-11-30T05:59",
    "imageUrl": "https://cards.scryfall.io/large/front/e/6/e61ae0e2-8170-453e-93dd-f8ee82290677.jpg?1783926966",
    "imageLarge": "https://cards.scryfall.io/png/front/e/6/e61ae0e2-8170-453e-93dd-f8ee82290677.png?1783926966",
    "faceImages": null,
@@ -1042,31 +1066,31 @@
    "foilType": "Traditional foil",
    "condition": "NM/LP",
    "quantity": 1,
-   "priceUsd": 89.13,
+   "priceUsd": 88.82,
    "priceEstimated": false,
-   "priceUpdated": "2026-11-23",
+   "priceUpdated": "2026-11-30",
    "priceSource": "TCGplayer market (live)",
    "tcgplayerId": 504303,
    "recentSales": [
     {
-     "date": "2026-11-23",
-     "condition": "Near Mint",
+     "date": "2026-11-30",
+     "condition": "Lightly Played",
      "variant": "Foil",
-     "price": 87.78,
+     "price": 76.62,
      "shipping": 0.0,
      "qty": 1
     },
     {
-     "date": "2026-11-22",
+     "date": "2026-11-28",
      "condition": "Lightly Played",
      "variant": "Foil",
      "price": 76.62,
-     "shipping": 0.99,
+     "shipping": 1.31,
      "qty": 1
     }
    ],
    "salesMatchedVariant": true,
-   "salesFetched": "2026-11-23T06:00",
+   "salesFetched": "2026-11-30T05:59",
    "imageUrl": "https://cards.scryfall.io/large/front/d/a/da65d83c-67bd-4d54-9c9a-50d57ca115bb.jpg?1783915494",
    "imageLarge": "https://cards.scryfall.io/png/front/d/a/da65d83c-67bd-4d54-9c9a-50d57ca115bb.png?1783915494",
    "faceImages": null,
@@ -1087,23 +1111,31 @@
    "foilType": "Traditional foil",
    "condition": "NM/LP",
    "quantity": 1,
-   "priceUsd": 88.81,
+   "priceUsd": 87.48,
    "priceEstimated": false,
-   "priceUpdated": "2026-11-23",
+   "priceUpdated": "2026-11-30",
    "priceSource": "TCGplayer market (live)",
    "tcgplayerId": 623998,
    "recentSales": [
     {
-     "date": "2026-11-22",
-     "condition": "Lightly Played",
+     "date": "2026-11-30",
+     "condition": "Near Mint",
      "variant": "Foil",
-     "price": 82.5,
+     "price": 87.25,
+     "shipping": 0.0,
+     "qty": 1
+    },
+    {
+     "date": "2026-11-30",
+     "condition": "Near Mint",
+     "variant": "Foil",
+     "price": 85.94,
      "shipping": 0.0,
      "qty": 1
     }
    ],
    "salesMatchedVariant": true,
-   "salesFetched": "2026-11-23T06:00",
+   "salesFetched": "2026-11-30T05:59",
    "imageUrl": "https://cards.scryfall.io/large/front/8/9/894105c4-d3ce-4d38-855b-24aa47b112c1.jpg?1783907426",
    "imageLarge": "https://cards.scryfall.io/png/front/8/9/894105c4-d3ce-4d38-855b-24aa47b112c1.png?1783907426",
    "faceImages": null,
@@ -1124,61 +1156,130 @@
    "foilType": "Traditional foil",
    "condition": "NM/LP",
    "quantity": 1,
-   "priceUsd": 82.0,
+   "priceUsd": 84.14,
    "priceEstimated": false,
-   "priceUpdated": "2026-11-23",
+   "priceUpdated": "2026-11-30",
    "priceSource": "TCGplayer market (live)",
    "tcgplayerId": 57648,
    "recentSales": [
     {
-     "date": "2026-11-18",
-     "condition": "Lightly Played",
-     "variant": "Foil",
-     "price": 72.75,
-     "shipping": 0.0,
-     "qty": 1
-    },
-    {
-     "date": "2026-11-12",
-     "condition": "Lightly Played",
-     "variant": "Foil",
-     "price": 76.0,
-     "shipping": 1.0,
-     "qty": 1
-    },
-    {
-     "date": "2026-11-07",
-     "condition": "Moderately Played",
-     "variant": "Foil",
-     "price": 63.5,
-     "shipping": 2.5,
-     "qty": 1
-    },
-    {
-     "date": "2026-10-19",
+     "date": "2026-11-30",
      "condition": "Near Mint",
      "variant": "Foil",
-     "price": 91.99,
+     "price": 92.11,
      "shipping": 0.0,
      "qty": 1
     },
     {
-     "date": "2026-10-05",
+     "date": "2026-11-29",
+     "condition": "Lightly Played",
+     "variant": "Foil",
+     "price": 70.74,
+     "shipping": 0.0,
+     "qty": 1
+    },
+    {
+     "date": "2026-11-28",
+     "condition": "Near Mint",
+     "variant": "Foil",
+     "price": 92.0,
+     "shipping": 0.0,
+     "qty": 1
+    },
+    {
+     "date": "2026-11-28",
+     "condition": "Lightly Played",
+     "variant": "Foil",
+     "price": 70.75,
+     "shipping": 0.0,
+     "qty": 1
+    },
+    {
+     "date": "2026-11-27",
      "condition": "Moderately Played",
      "variant": "Foil",
-     "price": 69.69,
+     "price": 64.16,
      "shipping": 0.0,
      "qty": 1
     }
    ],
    "salesMatchedVariant": true,
-   "salesFetched": "2026-11-23T06:00",
+   "salesFetched": "2026-11-30T05:59",
    "imageUrl": "https://cards.scryfall.io/large/front/7/3/7393a74a-5bf4-468f-a40e-3ad1b99bb701.jpg?1783940866",
    "imageLarge": "https://cards.scryfall.io/png/front/7/3/7393a74a-5bf4-468f-a40e-3ad1b99bb701.png?1783940866",
    "faceImages": null,
    "scryfallUri": "https://scryfall.com/card/j12/2/flusterstorm",
    "tcgplayerUri": "https://www.tcgplayer.com/product/57648",
    "artist": "Erica Yang",
+   "collection": "Big Marn deck"
+  },
+  {
+   "id": "akh-2-foil-big_marn_deck",
+   "name": "Anointed Procession",
+   "set": "Amonkhet",
+   "setCode": "AKH",
+   "collectorNumber": "2",
+   "rarity": "rare",
+   "treatment": "Regular",
+   "finish": "foil",
+   "foilType": "Traditional foil",
+   "condition": "NM/LP",
+   "quantity": 1,
+   "priceUsd": 80.37,
+   "priceEstimated": false,
+   "priceUpdated": "2026-11-30",
+   "priceSource": "TCGplayer market (live)",
+   "tcgplayerId": 130149,
+   "recentSales": [
+    {
+     "date": "2026-11-30",
+     "condition": "Moderately Played",
+     "variant": "Normal",
+     "price": 46.81,
+     "shipping": 0.0,
+     "qty": 1
+    },
+    {
+     "date": "2026-11-30",
+     "condition": "Lightly Played",
+     "variant": "Normal",
+     "price": 49.99,
+     "shipping": 0.0,
+     "qty": 1
+    },
+    {
+     "date": "2026-11-30",
+     "condition": "Near Mint",
+     "variant": "Normal",
+     "price": 56.45,
+     "shipping": 1.5,
+     "qty": 1
+    },
+    {
+     "date": "2026-11-30",
+     "condition": "Near Mint",
+     "variant": "Normal",
+     "price": 58.87,
+     "shipping": 0.0,
+     "qty": 1
+    },
+    {
+     "date": "2026-11-30",
+     "condition": "Near Mint",
+     "variant": "Normal",
+     "price": 76.95,
+     "shipping": 0.0,
+     "qty": 1
+    }
+   ],
+   "salesMatchedVariant": false,
+   "salesFetched": "2026-11-30T05:59",
+   "imageUrl": "https://cards.scryfall.io/large/front/9/a/9a52c265-6920-4929-ba0a-70da08df01f1.jpg?1783936544",
+   "imageLarge": "https://cards.scryfall.io/png/front/9/a/9a52c265-6920-4929-ba0a-70da08df01f1.png?1783936544",
+   "faceImages": null,
+   "scryfallUri": "https://scryfall.com/card/akh/2/anointed-procession",
+   "tcgplayerUri": "https://www.tcgplayer.com/product/130149",
+   "artist": "Victor Adame Minguez",
    "collection": "Big Marn deck"
   },
   {
@@ -1193,12 +1294,36 @@
    "foilType": "Surge foil",
    "condition": "NM/LP",
    "quantity": 1,
-   "priceUsd": 78.62,
+   "priceUsd": 75.49,
    "priceEstimated": false,
-   "priceUpdated": "2026-11-23",
+   "priceUpdated": "2026-11-30",
    "priceSource": "TCGplayer market (live)",
    "tcgplayerId": 285804,
    "recentSales": [
+    {
+     "date": "2026-11-30",
+     "condition": "Near Mint",
+     "variant": "Foil",
+     "price": 64.45,
+     "shipping": 1.49,
+     "qty": 1
+    },
+    {
+     "date": "2026-11-28",
+     "condition": "Near Mint",
+     "variant": "Foil",
+     "price": 65.0,
+     "shipping": 0.0,
+     "qty": 1
+    },
+    {
+     "date": "2026-11-28",
+     "condition": "Near Mint",
+     "variant": "Foil",
+     "price": 65.0,
+     "shipping": 0.0,
+     "qty": 1
+    },
     {
      "date": "2026-11-19",
      "condition": "Near Mint",
@@ -1214,109 +1339,16 @@
      "price": 78.99,
      "shipping": 0.0,
      "qty": 1
-    },
-    {
-     "date": "2026-11-13",
-     "condition": "Near Mint",
-     "variant": "Foil",
-     "price": 69.0,
-     "shipping": 0.0,
-     "qty": 1
-    },
-    {
-     "date": "2026-11-09",
-     "condition": "Near Mint",
-     "variant": "Foil",
-     "price": 81.0,
-     "shipping": 0.0,
-     "qty": 1
-    },
-    {
-     "date": "2026-11-08",
-     "condition": "Near Mint",
-     "variant": "Foil",
-     "price": 82.34,
-     "shipping": 9.99,
-     "qty": 1
     }
    ],
    "salesMatchedVariant": true,
-   "salesFetched": "2026-11-23T06:00",
+   "salesFetched": "2026-11-30T05:59",
    "imageUrl": "https://cards.scryfall.io/large/front/e/7/e7517e8e-b424-4731-ba9d-6132bdefa6bf.jpg?1783920949",
    "imageLarge": "https://cards.scryfall.io/png/front/e/7/e7517e8e-b424-4731-ba9d-6132bdefa6bf.png?1783920949",
    "faceImages": null,
    "scryfallUri": "https://scryfall.com/card/40k/8/marneus-calgar",
    "tcgplayerUri": "https://www.tcgplayer.com/product/285804",
    "artist": "Slawomir Maniak",
-   "collection": "Big Marn deck"
-  },
-  {
-   "id": "akh-2-foil-big_marn_deck",
-   "name": "Anointed Procession",
-   "set": "Amonkhet",
-   "setCode": "AKH",
-   "collectorNumber": "2",
-   "rarity": "rare",
-   "treatment": "Regular",
-   "finish": "foil",
-   "foilType": "Traditional foil",
-   "condition": "NM/LP",
-   "quantity": 1,
-   "priceUsd": 78.46,
-   "priceEstimated": false,
-   "priceUpdated": "2026-11-23",
-   "priceSource": "TCGplayer market (live)",
-   "tcgplayerId": 130149,
-   "recentSales": [
-    {
-     "date": "2026-11-23",
-     "condition": "Moderately Played",
-     "variant": "Normal",
-     "price": 46.29,
-     "shipping": 0.0,
-     "qty": 1
-    },
-    {
-     "date": "2026-11-23",
-     "condition": "Moderately Played",
-     "variant": "Normal",
-     "price": 46.29,
-     "shipping": 0.0,
-     "qty": 1
-    },
-    {
-     "date": "2026-11-23",
-     "condition": "Moderately Played",
-     "variant": "Normal",
-     "price": 46.29,
-     "shipping": 0.0,
-     "qty": 1
-    },
-    {
-     "date": "2026-11-23",
-     "condition": "Heavily Played",
-     "variant": "Normal",
-     "price": 46.64,
-     "shipping": 0.0,
-     "qty": 1
-    },
-    {
-     "date": "2026-11-23",
-     "condition": "Lightly Played",
-     "variant": "Normal",
-     "price": 29.98,
-     "shipping": 0.0,
-     "qty": 1
-    }
-   ],
-   "salesMatchedVariant": false,
-   "salesFetched": "2026-11-23T06:00",
-   "imageUrl": "https://cards.scryfall.io/large/front/9/a/9a52c265-6920-4929-ba0a-70da08df01f1.jpg?1783936544",
-   "imageLarge": "https://cards.scryfall.io/png/front/9/a/9a52c265-6920-4929-ba0a-70da08df01f1.png?1783936544",
-   "faceImages": null,
-   "scryfallUri": "https://scryfall.com/card/akh/2/anointed-procession",
-   "tcgplayerUri": "https://www.tcgplayer.com/product/130149",
-   "artist": "Victor Adame Minguez",
    "collection": "Big Marn deck"
   },
   {
@@ -1331,47 +1363,31 @@
    "foilType": "Traditional foil",
    "condition": "NM/LP",
    "quantity": 1,
-   "priceUsd": 64.62,
+   "priceUsd": 64.21,
    "priceEstimated": false,
-   "priceUpdated": "2026-11-23",
+   "priceUpdated": "2026-11-30",
    "priceSource": "TCGplayer market (live)",
    "tcgplayerId": 279273,
    "recentSales": [
     {
-     "date": "2026-11-23",
+     "date": "2026-11-30",
      "condition": "Near Mint",
      "variant": "Foil",
-     "price": 64.98,
+     "price": 64.5,
      "shipping": 0.0,
      "qty": 1
     },
     {
-     "date": "2026-11-23",
+     "date": "2026-11-29",
      "condition": "Near Mint",
      "variant": "Foil",
-     "price": 62.96,
-     "shipping": 0.0,
-     "qty": 1
-    },
-    {
-     "date": "2026-11-21",
-     "condition": "Near Mint",
-     "variant": "Foil",
-     "price": 65.26,
-     "shipping": 1.31,
-     "qty": 1
-    },
-    {
-     "date": "2026-11-21",
-     "condition": "Near Mint",
-     "variant": "Foil",
-     "price": 62.96,
+     "price": 64.5,
      "shipping": 0.0,
      "qty": 1
     }
    ],
    "salesMatchedVariant": true,
-   "salesFetched": "2026-11-23T06:00",
+   "salesFetched": "2026-11-30T06:00",
    "imageUrl": "https://cards.scryfall.io/large/front/f/a/fa4b80b1-fc8d-4da6-964a-3b85451c3049.jpg?1783922908",
    "imageLarge": "https://cards.scryfall.io/png/front/f/a/fa4b80b1-fc8d-4da6-964a-3b85451c3049.png?1783922908",
    "faceImages": null,
@@ -1392,55 +1408,55 @@
    "foilType": "Traditional foil",
    "condition": "NM/LP",
    "quantity": 1,
-   "priceUsd": 60.89,
+   "priceUsd": 60.52,
    "priceEstimated": false,
-   "priceUpdated": "2026-11-23",
+   "priceUpdated": "2026-11-30",
    "priceSource": "TCGplayer market (live)",
    "tcgplayerId": 662054,
    "recentSales": [
     {
-     "date": "2026-11-22",
+     "date": "2026-11-30",
      "condition": "Near Mint",
      "variant": "Normal",
-     "price": 56.79,
+     "price": 58.28,
      "shipping": 0.0,
      "qty": 1
     },
     {
-     "date": "2026-11-22",
+     "date": "2026-11-30",
      "condition": "Near Mint",
      "variant": "Normal",
-     "price": 56.79,
+     "price": 55.19,
+     "shipping": 1.49,
+     "qty": 1
+    },
+    {
+     "date": "2026-11-30",
+     "condition": "Near Mint",
+     "variant": "Normal",
+     "price": 58.28,
      "shipping": 0.0,
      "qty": 1
     },
     {
-     "date": "2026-11-21",
+     "date": "2026-11-29",
      "condition": "Near Mint",
      "variant": "Normal",
-     "price": 56.79,
-     "shipping": 0.0,
-     "qty": 2
-    },
-    {
-     "date": "2026-11-21",
-     "condition": "Near Mint",
-     "variant": "Normal",
-     "price": 56.79,
+     "price": 57.91,
      "shipping": 0.0,
      "qty": 1
     },
     {
-     "date": "2026-11-21",
+     "date": "2026-11-28",
      "condition": "Near Mint",
      "variant": "Normal",
-     "price": 59.99,
+     "price": 62.66,
      "shipping": 0.0,
      "qty": 1
     }
    ],
    "salesMatchedVariant": false,
-   "salesFetched": "2026-11-23T06:00",
+   "salesFetched": "2026-11-30T06:00",
    "imageUrl": "https://cards.scryfall.io/large/front/6/8/68875b43-6839-467c-909e-52fd2212b7de.jpg?1783905112",
    "imageLarge": "https://cards.scryfall.io/png/front/6/8/68875b43-6839-467c-909e-52fd2212b7de.png?1783905112",
    "faceImages": null,
@@ -1461,106 +1477,61 @@
    "foilType": "Traditional foil",
    "condition": "NM/LP",
    "quantity": 1,
-   "priceUsd": 55.5,
+   "priceUsd": 54.41,
    "priceEstimated": false,
-   "priceUpdated": "2026-11-23",
+   "priceUpdated": "2026-11-30",
    "priceSource": "TCGplayer market (live)",
    "tcgplayerId": 498425,
    "recentSales": [
     {
-     "date": "2026-11-23",
+     "date": "2026-11-30",
      "condition": "Lightly Played",
-     "variant": "Foil",
-     "price": 48.68,
+     "variant": "Normal",
+     "price": 39.99,
      "shipping": 0.0,
      "qty": 1
     },
     {
-     "date": "2026-11-23",
+     "date": "2026-11-30",
      "condition": "Lightly Played",
-     "variant": "Foil",
-     "price": 52.82,
+     "variant": "Normal",
+     "price": 38.15,
+     "shipping": 2.99,
+     "qty": 1
+    },
+    {
+     "date": "2026-11-30",
+     "condition": "Near Mint",
+     "variant": "Normal",
+     "price": 44.02,
      "shipping": 0.0,
      "qty": 1
     },
     {
-     "date": "2026-11-22",
-     "condition": "Lightly Played",
-     "variant": "Foil",
-     "price": 47.95,
+     "date": "2026-11-30",
+     "condition": "Near Mint",
+     "variant": "Normal",
+     "price": 41.75,
+     "shipping": 0.0,
+     "qty": 1
+    },
+    {
+     "date": "2026-11-30",
+     "condition": "Near Mint",
+     "variant": "Normal",
+     "price": 52.66,
      "shipping": 0.0,
      "qty": 1
     }
    ],
-   "salesMatchedVariant": true,
-   "salesFetched": "2026-11-23T06:00",
+   "salesMatchedVariant": false,
+   "salesFetched": "2026-11-30T06:00",
    "imageUrl": "https://cards.scryfall.io/large/front/d/e/de2de055-5246-408b-80fe-cd01688c145e.jpg?1783916154",
    "imageLarge": "https://cards.scryfall.io/png/front/d/e/de2de055-5246-408b-80fe-cd01688c145e.png?1783916154",
    "faceImages": null,
    "scryfallUri": "https://scryfall.com/card/ltr/433/orcish-bowmasters",
    "tcgplayerUri": "https://www.tcgplayer.com/product/498425",
    "artist": "Tyler Jacobson",
-   "collection": "Big Marn deck"
-  },
-  {
-   "id": "zne-17-foil-big_marn_deck",
-   "name": "Morphic Pool",
-   "set": "Zendikar Rising Expeditions",
-   "setCode": "ZNE",
-   "collectorNumber": "17",
-   "rarity": "mythic",
-   "treatment": "Regular",
-   "finish": "foil",
-   "foilType": "Traditional foil",
-   "condition": "NM/LP",
-   "quantity": 1,
-   "priceUsd": 50.0,
-   "priceEstimated": false,
-   "priceUpdated": "2026-11-23",
-   "priceSource": "TCGplayer market (live)",
-   "tcgplayerId": 221816,
-   "recentSales": [
-    {
-     "date": "2026-11-22",
-     "condition": "Moderately Played",
-     "variant": "Foil",
-     "price": 40.2,
-     "shipping": 0.0,
-     "qty": 1
-    },
-    {
-     "date": "2026-11-21",
-     "condition": "Lightly Played",
-     "variant": "Foil",
-     "price": 46.97,
-     "shipping": 0.0,
-     "qty": 1
-    },
-    {
-     "date": "2026-11-20",
-     "condition": "Near Mint",
-     "variant": "Foil",
-     "price": 49.99,
-     "shipping": 0.0,
-     "qty": 1
-    },
-    {
-     "date": "2026-11-19",
-     "condition": "Near Mint",
-     "variant": "Foil",
-     "price": 46.99,
-     "shipping": 2.99,
-     "qty": 1
-    }
-   ],
-   "salesMatchedVariant": true,
-   "salesFetched": "2026-11-23T06:00",
-   "imageUrl": "https://cards.scryfall.io/large/front/b/e/be6604df-0888-420d-957e-93cf3d770a9e.jpg?1783929431",
-   "imageLarge": "https://cards.scryfall.io/png/front/b/e/be6604df-0888-420d-957e-93cf3d770a9e.png?1783929431",
-   "faceImages": null,
-   "scryfallUri": "https://scryfall.com/card/zne/17/morphic-pool",
-   "tcgplayerUri": "https://www.tcgplayer.com/product/221816",
-   "artist": "Steven Belledin",
    "collection": "Big Marn deck"
   },
   {
@@ -1575,31 +1546,23 @@
    "foilType": "Traditional foil",
    "condition": "NM/LP",
    "quantity": 1,
-   "priceUsd": 49.58,
+   "priceUsd": 51.51,
    "priceEstimated": false,
-   "priceUpdated": "2026-11-23",
+   "priceUpdated": "2026-11-30",
    "priceSource": "TCGplayer market (live)",
    "tcgplayerId": 503467,
    "recentSales": [
     {
-     "date": "2026-11-22",
-     "condition": "Near Mint",
+     "date": "2026-11-30",
+     "condition": "Lightly Played",
      "variant": "Foil",
-     "price": 44.0,
-     "shipping": 1.0,
-     "qty": 1
-    },
-    {
-     "date": "2026-11-22",
-     "condition": "Near Mint",
-     "variant": "Foil",
-     "price": 45.22,
-     "shipping": 1.27,
+     "price": 50.48,
+     "shipping": 7.99,
      "qty": 1
     }
    ],
    "salesMatchedVariant": true,
-   "salesFetched": "2026-11-23T06:00",
+   "salesFetched": "2026-11-30T06:00",
    "imageUrl": "https://cards.scryfall.io/large/front/a/3/a30c266d-579e-4757-a4d6-6722fa343a6c.jpg?1783915494",
    "imageLarge": "https://cards.scryfall.io/png/front/a/3/a30c266d-579e-4757-a4d6-6722fa343a6c.png?1783915494",
    "faceImages": null,
@@ -1620,55 +1583,55 @@
    "foilType": "Traditional foil",
    "condition": "NM/LP",
    "quantity": 1,
-   "priceUsd": 49.55,
+   "priceUsd": 48.99,
    "priceEstimated": true,
-   "priceUpdated": "2026-11-23",
+   "priceUpdated": "2026-11-30",
    "priceSource": "Scryfall (TCGplayer feed)",
    "tcgplayerId": 617863,
    "recentSales": [
     {
-     "date": "2026-11-22",
+     "date": "2026-11-30",
      "condition": "Near Mint",
      "variant": "Normal",
-     "price": 50.7,
+     "price": 52.34,
      "shipping": 0.0,
      "qty": 1
     },
     {
-     "date": "2026-11-22",
-     "condition": "Near Mint",
-     "variant": "Normal",
-     "price": 50.17,
-     "shipping": 0.0,
-     "qty": 1
-    },
-    {
-     "date": "2026-11-22",
+     "date": "2026-11-30",
      "condition": "Near Mint",
      "variant": "Normal",
      "price": 16.95,
      "shipping": 0.0,
-     "qty": 1
-    },
-    {
-     "date": "2026-11-20",
-     "condition": "Near Mint",
-     "variant": "Normal",
-     "price": 53.25,
-     "shipping": 0.0,
      "qty": 2
     },
     {
-     "date": "2026-11-20",
+     "date": "2026-11-30",
      "condition": "Near Mint",
      "variant": "Normal",
-     "price": 50.7,
+     "price": 49.3,
      "shipping": 0.0,
+     "qty": 1
+    },
+    {
+     "date": "2026-11-30",
+     "condition": "Near Mint",
+     "variant": "Normal",
+     "price": 48.0,
+     "shipping": 0.0,
+     "qty": 1
+    },
+    {
+     "date": "2026-11-29",
+     "condition": "Near Mint",
+     "variant": "Normal",
+     "price": 15.46,
+     "shipping": 1.49,
      "qty": 1
     }
    ],
    "salesMatchedVariant": false,
-   "salesFetched": "2026-11-23T06:00",
+   "salesFetched": "2026-11-30T06:00",
    "imageUrl": "https://cards.scryfall.io/large/front/b/2/b2d1219f-fadb-4427-8627-e5aef3589600.jpg?1783907933",
    "imageLarge": "https://cards.scryfall.io/png/front/b/2/b2d1219f-fadb-4427-8627-e5aef3589600.png?1783907933",
    "faceImages": null,
@@ -1689,61 +1652,122 @@
    "foilType": "Rainbow foil",
    "condition": "NM/LP",
    "quantity": 1,
-   "priceUsd": 48.31,
+   "priceUsd": 48.95,
    "priceEstimated": false,
-   "priceUpdated": "2026-11-23",
+   "priceUpdated": "2026-11-30",
    "priceSource": "TCGplayer market (live)",
    "tcgplayerId": 631610,
    "recentSales": [
     {
-     "date": "2026-11-22",
-     "condition": "Lightly Played",
+     "date": "2026-11-29",
+     "condition": "Near Mint",
+     "variant": "Foil",
+     "price": 49.35,
+     "shipping": 0.0,
+     "qty": 1
+    },
+    {
+     "date": "2026-11-28",
+     "condition": "Near Mint",
+     "variant": "Foil",
+     "price": 64.21,
+     "shipping": 0.0,
+     "qty": 1
+    },
+    {
+     "date": "2026-11-28",
+     "condition": "Near Mint",
      "variant": "Foil",
      "price": 49.37,
      "shipping": 0.0,
      "qty": 1
     },
     {
-     "date": "2026-11-18",
+     "date": "2026-11-28",
      "condition": "Near Mint",
      "variant": "Foil",
-     "price": 49.38,
+     "price": 49.37,
      "shipping": 0.0,
      "qty": 1
     },
     {
-     "date": "2026-11-17",
+     "date": "2026-11-27",
      "condition": "Near Mint",
      "variant": "Foil",
-     "price": 49.39,
+     "price": 49.37,
      "shipping": 0.0,
-     "qty": 1
-    },
-    {
-     "date": "2026-11-15",
-     "condition": "Near Mint",
-     "variant": "Foil",
-     "price": 48.4,
-     "shipping": 0.99,
-     "qty": 1
-    },
-    {
-     "date": "2026-11-12",
-     "condition": "Near Mint",
-     "variant": "Foil",
-     "price": 48.4,
-     "shipping": 0.99,
      "qty": 1
     }
    ],
    "salesMatchedVariant": true,
-   "salesFetched": "2026-11-23T06:00",
+   "salesFetched": "2026-11-30T06:00",
    "imageUrl": "https://cards.scryfall.io/large/front/7/7/776b5cdd-a1e3-4b41-aeb4-d68f1dbaf56d.jpg?1783906684",
    "imageLarge": "https://cards.scryfall.io/png/front/7/7/776b5cdd-a1e3-4b41-aeb4-d68f1dbaf56d.png?1783906684",
    "faceImages": null,
    "scryfallUri": "https://scryfall.com/card/sld/1898/bitterblossom",
    "tcgplayerUri": "https://www.tcgplayer.com/product/631610",
    "artist": "Princess Hidir",
+   "collection": "Big Marn deck"
+  },
+  {
+   "id": "zne-17-foil-big_marn_deck",
+   "name": "Morphic Pool",
+   "set": "Zendikar Rising Expeditions",
+   "setCode": "ZNE",
+   "collectorNumber": "17",
+   "rarity": "mythic",
+   "treatment": "Regular",
+   "finish": "foil",
+   "foilType": "Traditional foil",
+   "condition": "NM/LP",
+   "quantity": 1,
+   "priceUsd": 48.25,
+   "priceEstimated": false,
+   "priceUpdated": "2026-11-30",
+   "priceSource": "TCGplayer market (live)",
+   "tcgplayerId": 221816,
+   "recentSales": [
+    {
+     "date": "2026-11-30",
+     "condition": "Moderately Played",
+     "variant": "Foil",
+     "price": 40.56,
+     "shipping": 0.0,
+     "qty": 1
+    },
+    {
+     "date": "2026-11-29",
+     "condition": "Near Mint",
+     "variant": "Foil",
+     "price": 48.5,
+     "shipping": 1.99,
+     "qty": 1
+    },
+    {
+     "date": "2026-11-28",
+     "condition": "Moderately Played",
+     "variant": "Foil",
+     "price": 40.56,
+     "shipping": 0.0,
+     "qty": 1
+    },
+    {
+     "date": "2026-11-28",
+     "condition": "Near Mint",
+     "variant": "Foil",
+     "price": 48.69,
+     "shipping": 1.31,
+     "qty": 1
+    }
+   ],
+   "salesMatchedVariant": true,
+   "salesFetched": "2026-11-30T06:00",
+   "imageUrl": "https://cards.scryfall.io/large/front/b/e/be6604df-0888-420d-957e-93cf3d770a9e.jpg?1783929431",
+   "imageLarge": "https://cards.scryfall.io/png/front/b/e/be6604df-0888-420d-957e-93cf3d770a9e.png?1783929431",
+   "faceImages": null,
+   "scryfallUri": "https://scryfall.com/card/zne/17/morphic-pool",
+   "tcgplayerUri": "https://www.tcgplayer.com/product/221816",
+   "artist": "Steven Belledin",
    "collection": "Big Marn deck"
   },
   {
@@ -1758,55 +1782,55 @@
    "foilType": "Traditional foil",
    "condition": "NM/LP",
    "quantity": 1,
-   "priceUsd": 47.28,
+   "priceUsd": 47.01,
    "priceEstimated": true,
-   "priceUpdated": "2026-11-23",
+   "priceUpdated": "2026-11-30",
    "priceSource": "Scryfall (TCGplayer feed)",
    "tcgplayerId": 539217,
    "recentSales": [
     {
-     "date": "2026-11-22",
+     "date": "2026-11-29",
      "condition": "Near Mint",
      "variant": "Normal",
-     "price": 52.4,
+     "price": 44.28,
      "shipping": 0.0,
      "qty": 1
     },
     {
-     "date": "2026-11-21",
+     "date": "2026-11-29",
      "condition": "Near Mint",
      "variant": "Normal",
-     "price": 45.0,
+     "price": 43.45,
      "shipping": 0.0,
      "qty": 1
     },
     {
-     "date": "2026-11-20",
-     "condition": "Lightly Played",
+     "date": "2026-11-29",
+     "condition": "Near Mint",
      "variant": "Normal",
-     "price": 41.0,
-     "shipping": 1.49,
+     "price": 44.65,
+     "shipping": 0.0,
      "qty": 1
     },
     {
-     "date": "2026-11-19",
+     "date": "2026-11-29",
      "condition": "Near Mint",
      "variant": "Normal",
-     "price": 47.93,
-     "shipping": 0.0,
-     "qty": 2
+     "price": 39.5,
+     "shipping": 2.29,
+     "qty": 1
     },
     {
-     "date": "2026-11-19",
-     "condition": "Lightly Played",
+     "date": "2026-11-28",
+     "condition": "Near Mint",
      "variant": "Normal",
-     "price": 44.0,
+     "price": 44.29,
      "shipping": 0.0,
      "qty": 1
     }
    ],
    "salesMatchedVariant": false,
-   "salesFetched": "2026-11-23T06:00",
+   "salesFetched": "2026-11-30T06:00",
    "imageUrl": "https://cards.scryfall.io/large/front/b/7/b7210c3a-bbd3-4f3a-933b-a5618a4f7a52.jpg?1783912449",
    "imageLarge": "https://cards.scryfall.io/png/front/b/7/b7210c3a-bbd3-4f3a-933b-a5618a4f7a52.png?1783912449",
    "faceImages": null,
@@ -1827,55 +1851,55 @@
    "foilType": "Etched foil",
    "condition": "NM/LP",
    "quantity": 1,
-   "priceUsd": 44.08,
+   "priceUsd": 45.09,
    "priceEstimated": false,
-   "priceUpdated": "2026-11-23",
+   "priceUpdated": "2026-11-30",
    "priceSource": "TCGplayer market (live)",
    "tcgplayerId": 256409,
    "recentSales": [
     {
-     "date": "2026-11-22",
+     "date": "2026-11-30",
      "condition": "Near Mint",
      "variant": "Foil",
-     "price": 43.67,
+     "price": 49.99,
      "shipping": 0.0,
      "qty": 1
     },
     {
-     "date": "2026-11-21",
+     "date": "2026-11-30",
      "condition": "Near Mint",
      "variant": "Foil",
-     "price": 45.0,
+     "price": 49.99,
      "shipping": 0.0,
      "qty": 1
     },
     {
-     "date": "2026-11-20",
+     "date": "2026-11-29",
      "condition": "Near Mint",
      "variant": "Foil",
-     "price": 39.97,
-     "shipping": 0.98,
-     "qty": 1
-    },
-    {
-     "date": "2026-11-19",
-     "condition": "Lightly Played",
-     "variant": "Foil",
-     "price": 39.5,
+     "price": 44.99,
      "shipping": 0.0,
      "qty": 1
     },
     {
-     "date": "2026-11-18",
+     "date": "2026-11-29",
      "condition": "Near Mint",
      "variant": "Foil",
-     "price": 40.33,
-     "shipping": 0.98,
+     "price": 43.75,
+     "shipping": 1.25,
+     "qty": 1
+    },
+    {
+     "date": "2026-11-29",
+     "condition": "Near Mint",
+     "variant": "Foil",
+     "price": 44.0,
+     "shipping": 0.0,
      "qty": 1
     }
    ],
    "salesMatchedVariant": true,
-   "salesFetched": "2026-11-23T06:00",
+   "salesFetched": "2026-11-30T06:00",
    "imageUrl": "https://cards.scryfall.io/large/front/6/8/68357502-cf23-4bf6-ab4e-371428e540d0.jpg?1783924634",
    "imageLarge": "https://cards.scryfall.io/png/front/6/8/68357502-cf23-4bf6-ab4e-371428e540d0.png?1783924634",
    "faceImages": null,
@@ -1896,23 +1920,23 @@
    "foilType": "Traditional foil",
    "condition": "NM/LP",
    "quantity": 1,
-   "priceUsd": 43.57,
+   "priceUsd": 42.81,
    "priceEstimated": false,
-   "priceUpdated": "2026-11-23",
+   "priceUpdated": "2026-11-30",
    "priceSource": "TCGplayer market (live)",
    "tcgplayerId": 238616,
    "recentSales": [
     {
-     "date": "2026-11-23",
-     "condition": "Near Mint",
+     "date": "2026-11-30",
+     "condition": "Lightly Played",
      "variant": "Foil",
-     "price": 41.99,
+     "price": 41.06,
      "shipping": 0.0,
      "qty": 1
     }
    ],
    "salesMatchedVariant": true,
-   "salesFetched": "2026-11-23T06:00",
+   "salesFetched": "2026-11-30T06:00",
    "imageUrl": "https://cards.scryfall.io/large/front/c/7/c7057b04-e22f-4e33-9f08-b9fbd2e54bf5.jpg?1783926701",
    "imageLarge": "https://cards.scryfall.io/png/front/c/7/c7057b04-e22f-4e33-9f08-b9fbd2e54bf5.png?1783926701",
    "faceImages": null,
@@ -1933,55 +1957,55 @@
    "foilType": "Traditional foil",
    "condition": "NM/LP",
    "quantity": 1,
-   "priceUsd": 42.42,
+   "priceUsd": 41.95,
    "priceEstimated": false,
-   "priceUpdated": "2026-11-23",
+   "priceUpdated": "2026-11-30",
    "priceSource": "TCGplayer market (live)",
    "tcgplayerId": 238610,
    "recentSales": [
     {
-     "date": "2026-11-23",
-     "condition": "Lightly Played",
-     "variant": "Normal",
-     "price": 31.99,
-     "shipping": 1.99,
-     "qty": 1
-    },
-    {
-     "date": "2026-11-23",
+     "date": "2026-11-30",
      "condition": "Near Mint",
      "variant": "Normal",
-     "price": 34.41,
-     "shipping": 0.0,
+     "price": 36.78,
+     "shipping": 1.39,
      "qty": 1
     },
     {
-     "date": "2026-11-23",
+     "date": "2026-11-30",
      "condition": "Near Mint",
      "variant": "Normal",
-     "price": 34.4,
+     "price": 41.95,
      "shipping": 0.0,
      "qty": 1
     },
     {
-     "date": "2026-11-22",
-     "condition": "Lightly Played",
-     "variant": "Normal",
-     "price": 34.49,
-     "shipping": 0.0,
-     "qty": 1
-    },
-    {
-     "date": "2026-11-22",
+     "date": "2026-11-30",
      "condition": "Near Mint",
      "variant": "Normal",
-     "price": 34.89,
+     "price": 34.55,
      "shipping": 0.0,
      "qty": 1
+    },
+    {
+     "date": "2026-11-30",
+     "condition": "Moderately Played",
+     "variant": "Normal",
+     "price": 32.5,
+     "shipping": 0.0,
+     "qty": 1
+    },
+    {
+     "date": "2026-11-30",
+     "condition": "Near Mint",
+     "variant": "Normal",
+     "price": 34.55,
+     "shipping": 0.0,
+     "qty": 4
     }
    ],
    "salesMatchedVariant": false,
-   "salesFetched": "2026-11-23T06:00",
+   "salesFetched": "2026-11-30T06:00",
    "imageUrl": "https://cards.scryfall.io/large/front/7/1/71e491c5-8c07-449b-b2f1-ffa052e6d311.jpg?1783926793",
    "imageLarge": "https://cards.scryfall.io/png/front/7/1/71e491c5-8c07-449b-b2f1-ffa052e6d311.png?1783926793",
    "faceImages": null,
@@ -2002,31 +2026,31 @@
    "foilType": "Traditional foil",
    "condition": "NM/LP",
    "quantity": 1,
-   "priceUsd": 41.39,
+   "priceUsd": 40.94,
    "priceEstimated": false,
-   "priceUpdated": "2026-11-23",
+   "priceUpdated": "2026-11-30",
    "priceSource": "TCGplayer market (live)",
    "tcgplayerId": 552387,
    "recentSales": [
     {
-     "date": "2026-11-22",
+     "date": "2026-11-30",
      "condition": "Near Mint",
      "variant": "Foil",
-     "price": 41.37,
+     "price": 42.01,
      "shipping": 0.0,
      "qty": 1
     },
     {
-     "date": "2026-11-21",
-     "condition": "Lightly Played",
+     "date": "2026-11-29",
+     "condition": "Near Mint",
      "variant": "Foil",
-     "price": 42.3,
+     "price": 41.7,
      "shipping": 0.0,
      "qty": 1
     }
    ],
    "salesMatchedVariant": true,
-   "salesFetched": "2026-11-23T06:00",
+   "salesFetched": "2026-11-30T06:00",
    "imageUrl": "https://cards.scryfall.io/large/front/9/5/9500a456-1d7a-4463-975c-da0ad5af6baa.jpg?1783911200",
    "imageLarge": "https://cards.scryfall.io/png/front/9/5/9500a456-1d7a-4463-975c-da0ad5af6baa.png?1783911200",
    "faceImages": null,
@@ -2047,14 +2071,14 @@
    "foilType": "Galaxy foil",
    "condition": "NM/LP",
    "quantity": 1,
-   "priceUsd": 39.96,
+   "priceUsd": 39.88,
    "priceEstimated": false,
-   "priceUpdated": "2026-11-23",
+   "priceUpdated": "2026-11-30",
    "priceSource": "TCGplayer market (live)",
    "tcgplayerId": 641782,
    "recentSales": [
     {
-     "date": "2026-11-19",
+     "date": "2026-11-30",
      "condition": "Lightly Played",
      "variant": "Foil",
      "price": 38.73,
@@ -2062,40 +2086,40 @@
      "qty": 1
     },
     {
-     "date": "2026-11-19",
-     "condition": "Near Mint",
+     "date": "2026-11-29",
+     "condition": "Lightly Played",
      "variant": "Foil",
-     "price": 36.97,
-     "shipping": 1.49,
-     "qty": 1
-    },
-    {
-     "date": "2026-11-19",
-     "condition": "Near Mint",
-     "variant": "Foil",
-     "price": 38.46,
+     "price": 38.73,
      "shipping": 0.0,
      "qty": 1
     },
     {
-     "date": "2026-11-19",
+     "date": "2026-11-29",
      "condition": "Near Mint",
      "variant": "Foil",
-     "price": 38.4,
+     "price": 40.11,
      "shipping": 0.0,
      "qty": 1
     },
     {
-     "date": "2026-11-17",
+     "date": "2026-11-29",
+     "condition": "Lightly Played",
+     "variant": "Foil",
+     "price": 38.73,
+     "shipping": 0.0,
+     "qty": 1
+    },
+    {
+     "date": "2026-11-28",
      "condition": "Near Mint",
      "variant": "Foil",
-     "price": 38.79,
+     "price": 39.99,
      "shipping": 0.0,
      "qty": 1
     }
    ],
    "salesMatchedVariant": true,
-   "salesFetched": "2026-11-23T06:00",
+   "salesFetched": "2026-11-30T06:00",
    "imageUrl": "https://cards.scryfall.io/large/front/d/8/d854480d-a163-422b-a3dc-54dffd7b3eab.jpg?1783905872",
    "imageLarge": "https://cards.scryfall.io/png/front/d/8/d854480d-a163-422b-a3dc-54dffd7b3eab.png?1783905872",
    "faceImages": null,
@@ -2116,90 +2140,29 @@
    "foilType": "Traditional foil",
    "condition": "NM/LP",
    "quantity": 1,
-   "priceUsd": 39.51,
+   "priceUsd": 39.45,
    "priceEstimated": false,
-   "priceUpdated": "2026-11-23",
+   "priceUpdated": "2026-11-30",
    "priceSource": "TCGplayer market (live)",
    "tcgplayerId": 651905,
    "recentSales": [
     {
-     "date": "2026-11-23",
+     "date": "2026-11-30",
      "condition": "Lightly Played",
      "variant": "Foil",
-     "price": 32.4,
-     "shipping": 0.0,
+     "price": 36.0,
+     "shipping": 2.5,
      "qty": 1
-    },
-    {
-     "date": "2026-11-23",
-     "condition": "Lightly Played",
-     "variant": "Foil",
-     "price": 32.4,
-     "shipping": 0.99,
-     "qty": 2
     }
    ],
    "salesMatchedVariant": true,
-   "salesFetched": "2026-11-23T06:00",
+   "salesFetched": "2026-11-30T06:00",
    "imageUrl": "https://cards.scryfall.io/large/front/d/7/d7b0a0d5-a9fe-49ea-9250-8825b36accc0.jpg?1783905387",
    "imageLarge": "https://cards.scryfall.io/png/front/d/7/d7b0a0d5-a9fe-49ea-9250-8825b36accc0.png?1783905387",
    "faceImages": null,
    "scryfallUri": "https://scryfall.com/card/mar/19/opposition-agent",
    "tcgplayerUri": "https://www.tcgplayer.com/product/651905",
    "artist": "Tyler Kirkham",
-   "collection": "Big Marn deck"
-  },
-  {
-   "id": "2xm-345-foil-big_marn_deck",
-   "name": "Toxic Deluge",
-   "set": "Double Masters",
-   "setCode": "2XM",
-   "collectorNumber": "345",
-   "rarity": "rare",
-   "treatment": "Borderless, Box topper",
-   "finish": "foil",
-   "foilType": "Traditional foil",
-   "condition": "NM/LP",
-   "quantity": 1,
-   "priceUsd": 37.19,
-   "priceEstimated": false,
-   "priceUpdated": "2026-11-23",
-   "priceSource": "TCGplayer market (live)",
-   "tcgplayerId": 219499,
-   "recentSales": [
-    {
-     "date": "2026-11-22",
-     "condition": "Lightly Played",
-     "variant": "Foil",
-     "price": 34.7,
-     "shipping": 0.0,
-     "qty": 1
-    },
-    {
-     "date": "2026-11-21",
-     "condition": "Lightly Played",
-     "variant": "Foil",
-     "price": 35.0,
-     "shipping": 0.99,
-     "qty": 1
-    },
-    {
-     "date": "2026-11-18",
-     "condition": "Near Mint",
-     "variant": "Foil",
-     "price": 35.99,
-     "shipping": 0.0,
-     "qty": 1
-    }
-   ],
-   "salesMatchedVariant": true,
-   "salesFetched": "2026-11-23T06:00",
-   "imageUrl": "https://cards.scryfall.io/large/front/7/3/73731e45-51bb-4188-a54d-fdaa4bdfaf1f.jpg?1783930073",
-   "imageLarge": "https://cards.scryfall.io/png/front/7/3/73731e45-51bb-4188-a54d-fdaa4bdfaf1f.png?1783930073",
-   "faceImages": null,
-   "scryfallUri": "https://scryfall.com/card/2xm/345/toxic-deluge",
-   "tcgplayerUri": "https://www.tcgplayer.com/product/219499",
-   "artist": "Richard Kane Ferguson",
    "collection": "Big Marn deck"
   },
   {
@@ -2214,29 +2177,90 @@
    "foilType": "Traditional foil",
    "condition": "NM/LP",
    "quantity": 1,
-   "priceUsd": 36.2,
+   "priceUsd": 37.67,
    "priceEstimated": false,
-   "priceUpdated": "2026-11-23",
+   "priceUpdated": "2026-11-30",
    "priceSource": "TCGplayer market (live)",
    "tcgplayerId": 504585,
    "recentSales": [
     {
-     "date": "2026-11-22",
+     "date": "2026-11-30",
      "condition": "Near Mint",
      "variant": "Foil",
-     "price": 36.0,
-     "shipping": 1.49,
+     "price": 36.5,
+     "shipping": 0.99,
+     "qty": 1
+    },
+    {
+     "date": "2026-11-30",
+     "condition": "Lightly Played",
+     "variant": "Foil",
+     "price": 35.48,
+     "shipping": 0.0,
+     "qty": 1
+    },
+    {
+     "date": "2026-11-29",
+     "condition": "Near Mint",
+     "variant": "Foil",
+     "price": 37.12,
+     "shipping": 0.0,
+     "qty": 1
+    },
+    {
+     "date": "2026-11-29",
+     "condition": "Near Mint",
+     "variant": "Foil",
+     "price": 35.26,
+     "shipping": 0.99,
      "qty": 1
     }
    ],
    "salesMatchedVariant": true,
-   "salesFetched": "2026-11-23T06:00",
+   "salesFetched": "2026-11-30T06:00",
    "imageUrl": "https://cards.scryfall.io/large/front/3/c/3c3bf400-31c0-4ae4-8429-0f6fb92cbe9e.jpg?1783915496",
    "imageLarge": "https://cards.scryfall.io/png/front/3/c/3c3bf400-31c0-4ae4-8429-0f6fb92cbe9e.png?1783915496",
    "faceImages": null,
    "scryfallUri": "https://scryfall.com/card/cmm/692/flawless-maneuver",
    "tcgplayerUri": "https://www.tcgplayer.com/product/504585",
    "artist": "Warren Mahy",
+   "collection": "Big Marn deck"
+  },
+  {
+   "id": "2xm-345-foil-big_marn_deck",
+   "name": "Toxic Deluge",
+   "set": "Double Masters",
+   "setCode": "2XM",
+   "collectorNumber": "345",
+   "rarity": "rare",
+   "treatment": "Borderless, Box topper",
+   "finish": "foil",
+   "foilType": "Traditional foil",
+   "condition": "NM/LP",
+   "quantity": 1,
+   "priceUsd": 37.47,
+   "priceEstimated": false,
+   "priceUpdated": "2026-11-30",
+   "priceSource": "TCGplayer market (live)",
+   "tcgplayerId": 219499,
+   "recentSales": [
+    {
+     "date": "2026-11-28",
+     "condition": "Near Mint",
+     "variant": "Foil",
+     "price": 38.82,
+     "shipping": 0.0,
+     "qty": 1
+    }
+   ],
+   "salesMatchedVariant": true,
+   "salesFetched": "2026-11-30T06:00",
+   "imageUrl": "https://cards.scryfall.io/large/front/7/3/73731e45-51bb-4188-a54d-fdaa4bdfaf1f.jpg?1783930073",
+   "imageLarge": "https://cards.scryfall.io/png/front/7/3/73731e45-51bb-4188-a54d-fdaa4bdfaf1f.png?1783930073",
+   "faceImages": null,
+   "scryfallUri": "https://scryfall.com/card/2xm/345/toxic-deluge",
+   "tcgplayerUri": "https://www.tcgplayer.com/product/219499",
+   "artist": "Richard Kane Ferguson",
    "collection": "Big Marn deck"
   },
   {
@@ -2251,45 +2275,122 @@
    "foilType": null,
    "condition": "NM/LP",
    "quantity": 1,
-   "priceUsd": 35.87,
+   "priceUsd": 37.2,
    "priceEstimated": false,
-   "priceUpdated": "2026-11-23",
+   "priceUpdated": "2026-11-30",
    "priceSource": "TCGplayer market (live)",
    "tcgplayerId": 262437,
    "recentSales": [
     {
-     "date": "2026-11-22",
+     "date": "2026-11-30",
      "condition": "Near Mint",
      "variant": "Normal",
-     "price": 35.72,
+     "price": 36.88,
      "shipping": 0.0,
      "qty": 1
     },
     {
-     "date": "2026-11-22",
-     "condition": "Lightly Played",
+     "date": "2026-11-30",
+     "condition": "Near Mint",
      "variant": "Normal",
-     "price": 35.87,
+     "price": 36.87,
      "shipping": 0.0,
      "qty": 1
     },
     {
-     "date": "2026-11-22",
+     "date": "2026-11-30",
      "condition": "Near Mint",
      "variant": "Normal",
-     "price": 34.99,
+     "price": 42.24,
      "shipping": 0.0,
+     "qty": 1
+    },
+    {
+     "date": "2026-11-29",
+     "condition": "Near Mint",
+     "variant": "Normal",
+     "price": 35.0,
+     "shipping": 1.4,
      "qty": 1
     }
    ],
    "salesMatchedVariant": true,
-   "salesFetched": "2026-11-23T06:00",
+   "salesFetched": "2026-11-30T06:00",
    "imageUrl": "https://cards.scryfall.io/large/front/9/e/9e99599e-c594-42c6-b9e3-4dbb8e982f88.jpg?1783923760",
    "imageLarge": "https://cards.scryfall.io/png/front/9/e/9e99599e-c594-42c6-b9e3-4dbb8e982f88.png?1783923760",
    "faceImages": null,
    "scryfallUri": "https://scryfall.com/card/neo/414/otawara-soaring-city",
    "tcgplayerUri": "https://www.tcgplayer.com/product/262437",
    "artist": "Yuta Shimpo",
+   "collection": "Big Marn deck"
+  },
+  {
+   "id": "mkc-326-nonfoil-big_marn_deck",
+   "name": "Trouble in Pairs",
+   "set": "Murders at Karlov Manor Commander",
+   "setCode": "MKC",
+   "collectorNumber": "326",
+   "rarity": "rare",
+   "treatment": "Extended art",
+   "finish": "nonfoil",
+   "foilType": null,
+   "condition": "NM/LP",
+   "quantity": 1,
+   "priceUsd": 35.4,
+   "priceEstimated": false,
+   "priceUpdated": "2026-11-30",
+   "priceSource": "TCGplayer market (live)",
+   "tcgplayerId": 536016,
+   "recentSales": [
+    {
+     "date": "2026-11-30",
+     "condition": "Lightly Played",
+     "variant": "Normal",
+     "price": 42.99,
+     "shipping": 0.0,
+     "qty": 1
+    },
+    {
+     "date": "2026-11-30",
+     "condition": "Near Mint",
+     "variant": "Normal",
+     "price": 35.17,
+     "shipping": 0.0,
+     "qty": 1
+    },
+    {
+     "date": "2026-11-29",
+     "condition": "Near Mint",
+     "variant": "Normal",
+     "price": 45.32,
+     "shipping": 0.0,
+     "qty": 1
+    },
+    {
+     "date": "2026-11-29",
+     "condition": "Near Mint",
+     "variant": "Normal",
+     "price": 40.0,
+     "shipping": 0.0,
+     "qty": 1
+    },
+    {
+     "date": "2026-11-28",
+     "condition": "Lightly Played",
+     "variant": "Normal",
+     "price": 38.7,
+     "shipping": 0.0,
+     "qty": 1
+    }
+   ],
+   "salesMatchedVariant": true,
+   "salesFetched": "2026-11-30T06:00",
+   "imageUrl": "https://cards.scryfall.io/large/front/0/d/0dd4d070-38cf-4517-8152-84c9fcf2c984.jpg?1783912940",
+   "imageLarge": "https://cards.scryfall.io/png/front/0/d/0dd4d070-38cf-4517-8152-84c9fcf2c984.png?1783912940",
+   "faceImages": null,
+   "scryfallUri": "https://scryfall.com/card/mkc/326/trouble-in-pairs",
+   "tcgplayerUri": "https://www.tcgplayer.com/product/536016",
+   "artist": "Fay Dalton",
    "collection": "Big Marn deck"
   },
   {
@@ -2304,23 +2405,31 @@
    "foilType": "Traditional foil",
    "condition": "NM/LP",
    "quantity": 1,
-   "priceUsd": 35.37,
+   "priceUsd": 34.81,
    "priceEstimated": false,
-   "priceUpdated": "2026-11-23",
+   "priceUpdated": "2026-11-30",
    "priceSource": "TCGplayer market (live)",
    "tcgplayerId": 541292,
    "recentSales": [
     {
-     "date": "2026-11-20",
-     "condition": "Lightly Played",
+     "date": "2026-11-30",
+     "condition": "Near Mint",
      "variant": "Foil",
-     "price": 32.99,
-     "shipping": 0.0,
+     "price": 30.71,
+     "shipping": 1.99,
+     "qty": 1
+    },
+    {
+     "date": "2026-11-29",
+     "condition": "Near Mint",
+     "variant": "Foil",
+     "price": 28.0,
+     "shipping": 2.99,
      "qty": 1
     }
    ],
    "salesMatchedVariant": true,
-   "salesFetched": "2026-11-23T06:00",
+   "salesFetched": "2026-11-30T06:00",
    "imageUrl": "https://cards.scryfall.io/large/front/7/9/797b30b0-bc82-43fd-a842-d5879e2441bd.jpg?1783911152",
    "imageLarge": "https://cards.scryfall.io/png/front/7/9/797b30b0-bc82-43fd-a842-d5879e2441bd.png?1783911152",
    "faceImages": null,
@@ -2341,55 +2450,23 @@
    "foilType": "Traditional foil",
    "condition": "NM/LP",
    "quantity": 1,
-   "priceUsd": 33.23,
+   "priceUsd": 33.61,
    "priceEstimated": false,
-   "priceUpdated": "2026-11-23",
+   "priceUpdated": "2026-11-30",
    "priceSource": "TCGplayer market (live)",
    "tcgplayerId": 635394,
    "recentSales": [
     {
-     "date": "2026-11-23",
+     "date": "2026-11-29",
      "condition": "Near Mint",
-     "variant": "Normal",
-     "price": 7.5,
-     "shipping": 1.49,
-     "qty": 1
-    },
-    {
-     "date": "2026-11-23",
-     "condition": "Lightly Played",
-     "variant": "Normal",
-     "price": 10.28,
+     "variant": "Foil",
+     "price": 33.18,
      "shipping": 0.0,
-     "qty": 1
-    },
-    {
-     "date": "2026-11-22",
-     "condition": "Near Mint",
-     "variant": "Normal",
-     "price": 10.46,
-     "shipping": 1.49,
-     "qty": 1
-    },
-    {
-     "date": "2026-11-22",
-     "condition": "Near Mint",
-     "variant": "Normal",
-     "price": 11.47,
-     "shipping": 0.0,
-     "qty": 1
-    },
-    {
-     "date": "2026-11-22",
-     "condition": "Near Mint",
-     "variant": "Normal",
-     "price": 9.14,
-     "shipping": 1.29,
      "qty": 1
     }
    ],
-   "salesMatchedVariant": false,
-   "salesFetched": "2026-11-23T06:00",
+   "salesMatchedVariant": true,
+   "salesFetched": "2026-11-30T06:00",
    "imageUrl": "https://cards.scryfall.io/large/front/8/c/8c832508-e6f8-4581-8424-744f4e24fad2.jpg?1783906327",
    "imageLarge": "https://cards.scryfall.io/png/front/8/c/8c832508-e6f8-4581-8424-744f4e24fad2.png?1783906327",
    "faceImages": null,
@@ -2410,114 +2487,45 @@
    "foilType": null,
    "condition": "NM/LP",
    "quantity": 1,
-   "priceUsd": 33.13,
+   "priceUsd": 33.37,
    "priceEstimated": false,
-   "priceUpdated": "2026-11-23",
+   "priceUpdated": "2026-11-30",
    "priceSource": "TCGplayer market (live)",
    "tcgplayerId": 238613,
    "recentSales": [
     {
-     "date": "2026-11-23",
+     "date": "2026-11-30",
      "condition": "Near Mint",
      "variant": "Normal",
-     "price": 36.0,
+     "price": 33.29,
+     "shipping": 0.98,
+     "qty": 1
+    },
+    {
+     "date": "2026-11-30",
+     "condition": "Near Mint",
+     "variant": "Normal",
+     "price": 35.62,
      "shipping": 0.0,
      "qty": 1
     },
     {
-     "date": "2026-11-23",
-     "condition": "Lightly Played",
-     "variant": "Normal",
-     "price": 32.58,
-     "shipping": 0.0,
-     "qty": 1
-    },
-    {
-     "date": "2026-11-22",
+     "date": "2026-11-29",
      "condition": "Near Mint",
      "variant": "Normal",
-     "price": 36.0,
+     "price": 34.78,
      "shipping": 0.0,
-     "qty": 1
+     "qty": 2
     }
    ],
    "salesMatchedVariant": true,
-   "salesFetched": "2026-11-23T06:00",
+   "salesFetched": "2026-11-30T06:00",
    "imageUrl": "https://cards.scryfall.io/large/front/4/e/4e8397e6-d13a-4996-8fde-b8a9895de287.jpg?1783926703",
    "imageLarge": "https://cards.scryfall.io/png/front/4/e/4e8397e6-d13a-4996-8fde-b8a9895de287.png?1783926703",
    "faceImages": null,
    "scryfallUri": "https://scryfall.com/card/mh2/476/marsh-flats",
    "tcgplayerUri": "https://www.tcgplayer.com/product/238613",
    "artist": "Izzy",
-   "collection": "Big Marn deck"
-  },
-  {
-   "id": "mkc-326-nonfoil-big_marn_deck",
-   "name": "Trouble in Pairs",
-   "set": "Murders at Karlov Manor Commander",
-   "setCode": "MKC",
-   "collectorNumber": "326",
-   "rarity": "rare",
-   "treatment": "Extended art",
-   "finish": "nonfoil",
-   "foilType": null,
-   "condition": "NM/LP",
-   "quantity": 1,
-   "priceUsd": 32.68,
-   "priceEstimated": false,
-   "priceUpdated": "2026-11-23",
-   "priceSource": "TCGplayer market (live)",
-   "tcgplayerId": 536016,
-   "recentSales": [
-    {
-     "date": "2026-11-23",
-     "condition": "Lightly Played",
-     "variant": "Normal",
-     "price": 35.0,
-     "shipping": 0.0,
-     "qty": 1
-    },
-    {
-     "date": "2026-11-23",
-     "condition": "Near Mint",
-     "variant": "Normal",
-     "price": 34.92,
-     "shipping": 1.31,
-     "qty": 1
-    },
-    {
-     "date": "2026-11-22",
-     "condition": "Near Mint",
-     "variant": "Normal",
-     "price": 34.44,
-     "shipping": 1.31,
-     "qty": 1
-    },
-    {
-     "date": "2026-11-22",
-     "condition": "Near Mint",
-     "variant": "Normal",
-     "price": 41.61,
-     "shipping": 0.0,
-     "qty": 1
-    },
-    {
-     "date": "2026-11-22",
-     "condition": "Near Mint",
-     "variant": "Normal",
-     "price": 32.05,
-     "shipping": 1.99,
-     "qty": 1
-    }
-   ],
-   "salesMatchedVariant": true,
-   "salesFetched": "2026-11-23T06:00",
-   "imageUrl": "https://cards.scryfall.io/large/front/0/d/0dd4d070-38cf-4517-8152-84c9fcf2c984.jpg?1783912940",
-   "imageLarge": "https://cards.scryfall.io/png/front/0/d/0dd4d070-38cf-4517-8152-84c9fcf2c984.png?1783912940",
-   "faceImages": null,
-   "scryfallUri": "https://scryfall.com/card/mkc/326/trouble-in-pairs",
-   "tcgplayerUri": "https://www.tcgplayer.com/product/536016",
-   "artist": "Fay Dalton",
    "collection": "Big Marn deck"
   },
   {
@@ -2532,39 +2540,47 @@
    "foilType": "Traditional foil",
    "condition": "NM/LP",
    "quantity": 1,
-   "priceUsd": 31.85,
+   "priceUsd": 31.99,
    "priceEstimated": false,
-   "priceUpdated": "2026-11-23",
+   "priceUpdated": "2026-11-30",
    "priceSource": "TCGplayer market (live)",
    "tcgplayerId": 450583,
    "recentSales": [
     {
-     "date": "2026-11-22",
+     "date": "2026-11-30",
      "condition": "Near Mint",
      "variant": "Foil",
-     "price": 32.45,
-     "shipping": 0.0,
-     "qty": 1
-    },
-    {
-     "date": "2026-11-18",
-     "condition": "Near Mint",
-     "variant": "Foil",
-     "price": 33.0,
+     "price": 29.99,
      "shipping": 0.99,
      "qty": 1
     },
     {
-     "date": "2026-11-16",
+     "date": "2026-11-30",
      "condition": "Near Mint",
      "variant": "Foil",
-     "price": 32.42,
+     "price": 37.54,
      "shipping": 0.0,
+     "qty": 1
+    },
+    {
+     "date": "2026-11-28",
+     "condition": "Near Mint",
+     "variant": "Foil",
+     "price": 37.53,
+     "shipping": 0.0,
+     "qty": 1
+    },
+    {
+     "date": "2026-11-27",
+     "condition": "Near Mint",
+     "variant": "Foil",
+     "price": 31.99,
+     "shipping": 2.49,
      "qty": 1
     }
    ],
    "salesMatchedVariant": true,
-   "salesFetched": "2026-11-23T06:00",
+   "salesFetched": "2026-11-30T06:00",
    "imageUrl": "https://cards.scryfall.io/large/front/0/b/0b387332-5725-40c2-abf5-2562038e85a3.jpg?1783919220",
    "imageLarge": "https://cards.scryfall.io/png/front/0/b/0b387332-5725-40c2-abf5-2562038e85a3.png?1783919220",
    "faceImages": null,
@@ -2585,55 +2601,55 @@
    "foilType": null,
    "condition": "NM/LP",
    "quantity": 1,
-   "priceUsd": 29.43,
+   "priceUsd": 29.05,
    "priceEstimated": false,
-   "priceUpdated": "2026-11-23",
+   "priceUpdated": "2026-11-30",
    "priceSource": "TCGplayer market (live)",
    "tcgplayerId": 526242,
    "recentSales": [
     {
-     "date": "2026-11-23",
+     "date": "2026-11-30",
      "condition": "Near Mint",
      "variant": "Normal",
-     "price": 26.14,
-     "shipping": 0.79,
+     "price": 28.7,
+     "shipping": 0.0,
+     "qty": 2
+    },
+    {
+     "date": "2026-11-30",
+     "condition": "Near Mint",
+     "variant": "Normal",
+     "price": 27.0,
+     "shipping": 0.99,
      "qty": 1
     },
     {
-     "date": "2026-11-23",
+     "date": "2026-11-30",
      "condition": "Near Mint",
      "variant": "Normal",
-     "price": 24.99,
+     "price": 33.16,
      "shipping": 0.0,
      "qty": 1
     },
     {
-     "date": "2026-11-22",
+     "date": "2026-11-29",
      "condition": "Near Mint",
      "variant": "Normal",
-     "price": 30.47,
+     "price": 28.7,
      "shipping": 0.0,
      "qty": 1
     },
     {
-     "date": "2026-11-22",
-     "condition": "Lightly Played",
-     "variant": "Normal",
-     "price": 29.06,
-     "shipping": 0.0,
-     "qty": 1
-    },
-    {
-     "date": "2026-11-21",
+     "date": "2026-11-29",
      "condition": "Near Mint",
      "variant": "Normal",
-     "price": 24.99,
-     "shipping": 1.99,
+     "price": 28.7,
+     "shipping": 0.0,
      "qty": 1
     }
    ],
    "salesMatchedVariant": true,
-   "salesFetched": "2026-11-23T06:00",
+   "salesFetched": "2026-11-30T06:00",
    "imageUrl": "https://cards.scryfall.io/large/front/a/a/aa65e964-8ca5-4e56-b770-b50cddbc7365.jpg?1783913923",
    "imageLarge": "https://cards.scryfall.io/png/front/a/a/aa65e964-8ca5-4e56-b770-b50cddbc7365.png?1783913923",
    "faceImages": null,
@@ -2654,23 +2670,31 @@
    "foilType": "Traditional foil",
    "condition": "NM/LP",
    "quantity": 1,
-   "priceUsd": 27.64,
+   "priceUsd": 28.31,
    "priceEstimated": false,
-   "priceUpdated": "2026-11-23",
+   "priceUpdated": "2026-11-30",
    "priceSource": "TCGplayer market (live)",
    "tcgplayerId": 541299,
    "recentSales": [
     {
-     "date": "2026-11-22",
-     "condition": "Lightly Played",
+     "date": "2026-11-29",
+     "condition": "Near Mint",
      "variant": "Foil",
-     "price": 24.0,
-     "shipping": 1.49,
+     "price": 27.35,
+     "shipping": 0.0,
+     "qty": 1
+    },
+    {
+     "date": "2026-11-29",
+     "condition": "Near Mint",
+     "variant": "Foil",
+     "price": 26.46,
+     "shipping": 0.99,
      "qty": 1
     }
    ],
    "salesMatchedVariant": true,
-   "salesFetched": "2026-11-23T06:00",
+   "salesFetched": "2026-11-30T06:00",
    "imageUrl": "https://cards.scryfall.io/large/front/4/3/431eca69-ba8c-47c8-a325-22a844f83e80.jpg?1783911153",
    "imageLarge": "https://cards.scryfall.io/png/front/4/3/431eca69-ba8c-47c8-a325-22a844f83e80.png?1783911153",
    "faceImages": null,
@@ -2691,55 +2715,55 @@
    "foilType": "Traditional foil",
    "condition": "NM/LP",
    "quantity": 1,
-   "priceUsd": 25.48,
+   "priceUsd": 26.39,
    "priceEstimated": false,
-   "priceUpdated": "2026-11-23",
+   "priceUpdated": "2026-11-30",
    "priceSource": "TCGplayer market (live)",
    "tcgplayerId": 552631,
    "recentSales": [
     {
-     "date": "2026-11-23",
-     "condition": "Lightly Played",
-     "variant": "Normal",
-     "price": 22.13,
-     "shipping": 1.99,
-     "qty": 1
-    },
-    {
-     "date": "2026-11-23",
+     "date": "2026-11-30",
      "condition": "Near Mint",
      "variant": "Normal",
-     "price": 23.0,
-     "shipping": 0.99,
-     "qty": 1
-    },
-    {
-     "date": "2026-11-23",
-     "condition": "Lightly Played",
-     "variant": "Normal",
-     "price": 23.94,
-     "shipping": 0.0,
-     "qty": 1
-    },
-    {
-     "date": "2026-11-23",
-     "condition": "Near Mint",
-     "variant": "Normal",
-     "price": 22.48,
+     "price": 24.5,
      "shipping": 1.49,
      "qty": 1
     },
     {
-     "date": "2026-11-23",
+     "date": "2026-11-30",
+     "condition": "Lightly Played",
+     "variant": "Normal",
+     "price": 25.49,
+     "shipping": 0.0,
+     "qty": 1
+    },
+    {
+     "date": "2026-11-30",
      "condition": "Near Mint",
      "variant": "Normal",
-     "price": 22.49,
-     "shipping": 1.48,
+     "price": 28.38,
+     "shipping": 0.0,
+     "qty": 1
+    },
+    {
+     "date": "2026-11-30",
+     "condition": "Near Mint",
+     "variant": "Normal",
+     "price": 28.38,
+     "shipping": 0.0,
+     "qty": 1
+    },
+    {
+     "date": "2026-11-30",
+     "condition": "Near Mint",
+     "variant": "Normal",
+     "price": 24.05,
+     "shipping": 0.99,
      "qty": 1
     }
    ],
    "salesMatchedVariant": false,
-   "salesFetched": "2026-11-23T06:00",
+   "salesFetched": "2026-11-30T06:00",
    "imageUrl": "https://cards.scryfall.io/large/front/b/3/b334e4c6-d316-4141-8889-f95afcc04701.jpg?1784634565",
    "imageLarge": "https://cards.scryfall.io/png/front/b/3/b334e4c6-d316-4141-8889-f95afcc04701.png?1784634565",
    "faceImages": null,
@@ -2760,55 +2784,55 @@
    "foilType": "Traditional foil",
    "condition": "NM/LP",
    "quantity": 1,
-   "priceUsd": 24.06,
+   "priceUsd": 23.29,
    "priceEstimated": false,
-   "priceUpdated": "2026-11-23",
+   "priceUpdated": "2026-11-30",
    "priceSource": "TCGplayer market (live)",
    "tcgplayerId": 587975,
    "recentSales": [
     {
-     "date": "2026-11-22",
+     "date": "2026-11-28",
      "condition": "Near Mint",
      "variant": "Foil",
-     "price": 27.53,
+     "price": 25.72,
+     "shipping": 0.0,
+     "qty": 1
+    },
+    {
+     "date": "2026-11-28",
+     "condition": "Lightly Played",
+     "variant": "Foil",
+     "price": 21.9,
      "shipping": 0.0,
      "qty": 2
     },
     {
-     "date": "2026-11-20",
-     "condition": "Near Mint",
-     "variant": "Foil",
-     "price": 23.99,
-     "shipping": 0.0,
-     "qty": 1
-    },
-    {
-     "date": "2026-11-20",
-     "condition": "Near Mint",
-     "variant": "Foil",
-     "price": 22.39,
-     "shipping": 0.0,
-     "qty": 1
-    },
-    {
-     "date": "2026-11-20",
-     "condition": "Lightly Played",
-     "variant": "Foil",
-     "price": 19.82,
-     "shipping": 0.0,
-     "qty": 1
-    },
-    {
-     "date": "2026-11-20",
+     "date": "2026-11-28",
      "condition": "Near Mint",
      "variant": "Foil",
      "price": 22.4,
      "shipping": 0.0,
      "qty": 1
+    },
+    {
+     "date": "2026-11-28",
+     "condition": "Near Mint",
+     "variant": "Foil",
+     "price": 26.0,
+     "shipping": 0.0,
+     "qty": 1
+    },
+    {
+     "date": "2026-11-27",
+     "condition": "Near Mint",
+     "variant": "Foil",
+     "price": 20.95,
+     "shipping": 1.45,
+     "qty": 1
     }
    ],
    "salesMatchedVariant": true,
-   "salesFetched": "2026-11-23T06:00",
+   "salesFetched": "2026-11-30T06:00",
    "imageUrl": "https://cards.scryfall.io/large/front/8/d/8d4ed44c-7b95-4153-afde-cfa2fef4e146.jpg?1787979845",
    "imageLarge": "https://cards.scryfall.io/png/front/8/d/8d4ed44c-7b95-4153-afde-cfa2fef4e146.png?1787979845",
    "faceImages": null,
@@ -2829,55 +2853,55 @@
    "foilType": null,
    "condition": "NM/LP",
    "quantity": 1,
-   "priceUsd": 22.6,
+   "priceUsd": 22.93,
    "priceEstimated": false,
-   "priceUpdated": "2026-11-23",
+   "priceUpdated": "2026-11-30",
    "priceSource": "TCGplayer market (live)",
    "tcgplayerId": 590679,
    "recentSales": [
     {
-     "date": "2026-11-23",
+     "date": "2026-11-30",
      "condition": "Near Mint",
      "variant": "Normal",
-     "price": 25.07,
+     "price": 25.03,
      "shipping": 0.0,
      "qty": 1
     },
     {
-     "date": "2026-11-23",
-     "condition": "Lightly Played",
+     "date": "2026-11-30",
+     "condition": "Near Mint",
      "variant": "Normal",
-     "price": 21.86,
+     "price": 20.98,
+     "shipping": 1.5,
+     "qty": 1
+    },
+    {
+     "date": "2026-11-30",
+     "condition": "Near Mint",
+     "variant": "Normal",
+     "price": 22.64,
      "shipping": 0.0,
      "qty": 1
     },
     {
-     "date": "2026-11-23",
-     "condition": "Lightly Played",
+     "date": "2026-11-30",
+     "condition": "Near Mint",
      "variant": "Normal",
-     "price": 20.24,
-     "shipping": 0.99,
+     "price": 21.77,
+     "shipping": 0.0,
      "qty": 1
     },
     {
-     "date": "2026-11-22",
+     "date": "2026-11-29",
      "condition": "Near Mint",
      "variant": "Normal",
-     "price": 20.75,
-     "shipping": 0.99,
-     "qty": 1
-    },
-    {
-     "date": "2026-11-22",
-     "condition": "Near Mint",
-     "variant": "Normal",
-     "price": 24.67,
+     "price": 21.77,
      "shipping": 0.0,
      "qty": 1
     }
    ],
    "salesMatchedVariant": true,
-   "salesFetched": "2026-11-23T06:00",
+   "salesFetched": "2026-11-30T06:00",
    "imageUrl": "https://cards.scryfall.io/large/front/8/b/8bf88010-799d-4217-8e79-308bec7ad2ff.jpg?1783908857",
    "imageLarge": "https://cards.scryfall.io/png/front/8/b/8bf88010-799d-4217-8e79-308bec7ad2ff.png?1783908857",
    "faceImages": null,
@@ -2898,14 +2922,22 @@
    "foilType": "Traditional foil",
    "condition": "NM/LP",
    "quantity": 1,
-   "priceUsd": 21.3,
+   "priceUsd": 21.55,
    "priceEstimated": true,
-   "priceUpdated": "2026-11-23",
+   "priceUpdated": "2026-11-30",
    "priceSource": "Scryfall (TCGplayer feed)",
    "tcgplayerId": 583897,
    "recentSales": [
     {
-     "date": "2026-11-13",
+     "date": "2026-11-28",
+     "condition": "Near Mint",
+     "variant": "Normal",
+     "price": 23.75,
+     "shipping": 3.99,
+     "qty": 1
+    },
+    {
+     "date": "2026-11-28",
      "condition": "Near Mint",
      "variant": "Normal",
      "price": 23.49,
@@ -2913,40 +2945,32 @@
      "qty": 1
     },
     {
-     "date": "2026-11-13",
-     "condition": "Near Mint",
-     "variant": "Normal",
-     "price": 21.99,
-     "shipping": 0.0,
-     "qty": 1
-    },
-    {
-     "date": "2026-11-11",
-     "condition": "Near Mint",
-     "variant": "Normal",
-     "price": 21.97,
-     "shipping": 0.99,
-     "qty": 1
-    },
-    {
-     "date": "2026-11-09",
-     "condition": "Near Mint",
-     "variant": "Normal",
-     "price": 23.49,
-     "shipping": 0.0,
-     "qty": 1
-    },
-    {
-     "date": "2026-11-02",
+     "date": "2026-11-28",
      "condition": "Lightly Played",
      "variant": "Normal",
-     "price": 18.0,
-     "shipping": 4.99,
+     "price": 29.1,
+     "shipping": 0.0,
+     "qty": 1
+    },
+    {
+     "date": "2026-11-25",
+     "condition": "Near Mint",
+     "variant": "Normal",
+     "price": 21.3,
+     "shipping": 2.99,
+     "qty": 1
+    },
+    {
+     "date": "2026-11-25",
+     "condition": "Near Mint",
+     "variant": "Normal",
+     "price": 23.49,
+     "shipping": 0.0,
      "qty": 1
     }
    ],
    "salesMatchedVariant": false,
-   "salesFetched": "2026-11-23T06:00",
+   "salesFetched": "2026-11-30T06:00",
    "imageUrl": "https://cards.scryfall.io/large/front/3/8/384a1033-bf43-44d7-8d82-d61fc6c2d65a.jpg?1783909218",
    "imageLarge": "https://cards.scryfall.io/png/front/3/8/384a1033-bf43-44d7-8d82-d61fc6c2d65a.png?1783909218",
    "faceImages": null,
